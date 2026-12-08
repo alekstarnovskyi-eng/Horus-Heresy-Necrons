@@ -28,6 +28,9 @@ def check(doc, label):
         if isinstance(o, dict):
             consids = {c["id"] for c in o.get("constraints", []) if "id" in c}
             ctx2 = ctx | consids
+            for e in o.get("selectionEntries", []):
+                if "targetId" in e:
+                    problems.append(f"{label}: link placed in selectionEntries ({e.get('name')})")
             if "targetId" in o and o["targetId"] not in all_ids:
                 problems.append(f"{label}: unresolved targetId {o['targetId']} ({o.get('name')})")
             if "childId" in o and o["childId"] not in KEYWORDS and o["childId"] not in all_ids:

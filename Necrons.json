@@ -5,9 +5,9 @@
     "authorName": "IvRom201 / generated from Codex Xenologica – Necrons v1.5",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
-    "gameSystemRevision": 58,
+    "gameSystemRevision": 59,
     "library": false,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "publications": [
@@ -16073,6 +16073,56 @@
                     ]
                   }
                 ]
+              },
+              {
+                "name": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)",
+                "id": "1a50-9521-9c0e-3142",
+                "hidden": true,
+                "import": true,
+                "targetId": "f706-cbbe-b48b-2b1e",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "7909-c586-6000-67b9",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 3
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "name",
+                    "type": "set",
+                    "value": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)"
+                  },
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "22b2-6300-49d6-ca9f",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: The Symbiosis"
               }
             ],
             "selectionEntryGroups": [
@@ -16339,58 +16389,6 @@
                     ]
                   }
                 ]
-              }
-            ],
-            "selectionEntries": [
-              {
-                "name": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)",
-                "id": "1a50-9521-9c0e-3142",
-                "hidden": true,
-                "import": true,
-                "targetId": "f706-cbbe-b48b-2b1e",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "7909-c586-6000-67b9",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 3
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "field": "name",
-                    "type": "set",
-                    "value": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)"
-                  },
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "22b2-6300-49d6-ca9f",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: The Symbiosis"
               }
             ],
             "constraints": [
@@ -16752,6 +16750,56 @@
                     ]
                   }
                 ]
+              },
+              {
+                "name": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)",
+                "id": "96ee-fa62-26a3-784a",
+                "hidden": true,
+                "import": true,
+                "targetId": "f706-cbbe-b48b-2b1e",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "8342-86cf-78bc-3fd9",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 3
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "name",
+                    "type": "set",
+                    "value": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)"
+                  },
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "22b2-6300-49d6-ca9f",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: The Symbiosis"
               }
             ],
             "selectionEntryGroups": [
@@ -17106,58 +17154,6 @@
                     ]
                   }
                 ]
-              }
-            ],
-            "selectionEntries": [
-              {
-                "name": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)",
-                "id": "96ee-fa62-26a3-784a",
-                "hidden": true,
-                "import": true,
-                "targetId": "f706-cbbe-b48b-2b1e",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "8342-86cf-78bc-3fd9",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 3
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "field": "name",
-                    "type": "set",
-                    "value": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)"
-                  },
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "22b2-6300-49d6-ca9f",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: The Symbiosis"
               }
             ],
             "constraints": [
@@ -17592,6 +17588,56 @@
                     ]
                   }
                 ]
+              },
+              {
+                "name": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)",
+                "id": "4fef-e3dc-98b9-d817",
+                "hidden": true,
+                "import": true,
+                "targetId": "f706-cbbe-b48b-2b1e",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "c0f6-d71b-acd3-a700",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 3
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "name",
+                    "type": "set",
+                    "value": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)"
+                  },
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "22b2-6300-49d6-ca9f",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: The Symbiosis"
               }
             ],
             "selectionEntryGroups": [
@@ -17836,56 +17882,6 @@
               }
             ],
             "selectionEntries": [
-              {
-                "name": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)",
-                "id": "4fef-e3dc-98b9-d817",
-                "hidden": true,
-                "import": true,
-                "targetId": "f706-cbbe-b48b-2b1e",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "c0f6-d71b-acd3-a700",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 3
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "field": "name",
-                    "type": "set",
-                    "value": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)"
-                  },
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "22b2-6300-49d6-ca9f",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: The Symbiosis"
-              },
               {
                 "name": "Nemesor Trait",
                 "id": "af47-0d6f-f6a9-5798",
@@ -18315,6 +18311,56 @@
                     ]
                   }
                 ]
+              },
+              {
+                "name": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)",
+                "id": "9750-7746-4c49-79a9",
+                "hidden": true,
+                "import": true,
+                "targetId": "f706-cbbe-b48b-2b1e",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "5a35-fb4f-0120-214b",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 3
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "name",
+                    "type": "set",
+                    "value": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)"
+                  },
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "22b2-6300-49d6-ca9f",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: The Symbiosis"
               }
             ],
             "selectionEntryGroups": [
@@ -18647,56 +18693,6 @@
               }
             ],
             "selectionEntries": [
-              {
-                "name": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)",
-                "id": "9750-7746-4c49-79a9",
-                "hidden": true,
-                "import": true,
-                "targetId": "f706-cbbe-b48b-2b1e",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "5a35-fb4f-0120-214b",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 3
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "field": "name",
-                    "type": "set",
-                    "value": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)"
-                  },
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "22b2-6300-49d6-ca9f",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: The Symbiosis"
-              },
               {
                 "name": "Nemesor Trait",
                 "id": "a964-1532-a472-7908",
@@ -19109,6 +19105,56 @@
                     "value": 1
                   }
                 ]
+              },
+              {
+                "name": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)",
+                "id": "1696-dcf6-b482-e3a1",
+                "hidden": true,
+                "import": true,
+                "targetId": "f706-cbbe-b48b-2b1e",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "e236-8c7b-4459-eeaa",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 3
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "name",
+                    "type": "set",
+                    "value": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)"
+                  },
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "22b2-6300-49d6-ca9f",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: The Symbiosis"
               }
             ],
             "selectionEntryGroups": [
@@ -19350,58 +19396,6 @@
                     ]
                   }
                 ]
-              }
-            ],
-            "selectionEntries": [
-              {
-                "name": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)",
-                "id": "1696-dcf6-b482-e3a1",
-                "hidden": true,
-                "import": true,
-                "targetId": "f706-cbbe-b48b-2b1e",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "e236-8c7b-4459-eeaa",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 3
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "field": "name",
-                    "type": "set",
-                    "value": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)"
-                  },
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "22b2-6300-49d6-ca9f",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: The Symbiosis"
               }
             ],
             "constraints": [
@@ -21102,6 +21096,56 @@
                     "includeChildSelections": true
                   }
                 ]
+              },
+              {
+                "name": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)",
+                "id": "4e1c-742d-c278-40bb",
+                "hidden": true,
+                "import": true,
+                "targetId": "f706-cbbe-b48b-2b1e",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "4e41-d693-13e0-3c66",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 3
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "name",
+                    "type": "set",
+                    "value": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)"
+                  },
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "22b2-6300-49d6-ca9f",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: The Symbiosis"
               }
             ],
             "selectionEntryGroups": [
@@ -21489,58 +21533,6 @@
                 ]
               }
             ],
-            "selectionEntries": [
-              {
-                "name": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)",
-                "id": "4e1c-742d-c278-40bb",
-                "hidden": true,
-                "import": true,
-                "targetId": "f706-cbbe-b48b-2b1e",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "4e41-d693-13e0-3c66",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 3
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "field": "name",
-                    "type": "set",
-                    "value": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)"
-                  },
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "22b2-6300-49d6-ca9f",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: The Symbiosis"
-              }
-            ],
             "infoLinks": [
               {
                 "name": "Ever-Living (5+)",
@@ -21786,6 +21778,56 @@
                     "includeChildSelections": true
                   }
                 ]
+              },
+              {
+                "name": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)",
+                "id": "1235-9605-00d1-1a19",
+                "hidden": true,
+                "import": true,
+                "targetId": "f706-cbbe-b48b-2b1e",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "3ee7-7cc1-a164-eff1",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 3
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "name",
+                    "type": "set",
+                    "value": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)"
+                  },
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "22b2-6300-49d6-ca9f",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: The Symbiosis"
               }
             ],
             "selectionEntryGroups": [
@@ -22171,58 +22213,6 @@
                     ]
                   }
                 ]
-              }
-            ],
-            "selectionEntries": [
-              {
-                "name": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)",
-                "id": "1235-9605-00d1-1a19",
-                "hidden": true,
-                "import": true,
-                "targetId": "f706-cbbe-b48b-2b1e",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "3ee7-7cc1-a164-eff1",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 3
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "field": "name",
-                    "type": "set",
-                    "value": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)"
-                  },
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "22b2-6300-49d6-ca9f",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: The Symbiosis"
               }
             ],
             "infoLinks": [
@@ -26237,6 +26227,52 @@
                     "value": 1
                   }
                 ]
+              },
+              {
+                "name": "Flensing Scarabs",
+                "id": "aaf8-cc5b-4033-82ca",
+                "hidden": true,
+                "import": true,
+                "targetId": "1d7e-ed38-1b86-4d16",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "0091-3f0a-f409-a388",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 1
+                  }
+                ],
+                "collective": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "99fe-e963-391f-0700",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: Dark Harvest"
               }
             ],
             "selectionEntryGroups": [
@@ -26359,54 +26395,6 @@
                     ]
                   }
                 ]
-              }
-            ],
-            "selectionEntries": [
-              {
-                "name": "Flensing Scarabs",
-                "id": "aaf8-cc5b-4033-82ca",
-                "hidden": true,
-                "import": true,
-                "targetId": "1d7e-ed38-1b86-4d16",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "0091-3f0a-f409-a388",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 1
-                  }
-                ],
-                "collective": true,
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "99fe-e963-391f-0700",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: Dark Harvest"
               }
             ],
             "constraints": [
@@ -26638,9 +26626,7 @@
                     "value": 1
                   }
                 ]
-              }
-            ],
-            "selectionEntries": [
+              },
               {
                 "name": "Flensing Scarabs",
                 "id": "b638-bff5-a8ad-35bb",
@@ -26653,7 +26639,7 @@
                     "id": "81b7-14c0-6a0e-0665",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -26870,6 +26856,52 @@
                     "value": 1
                   }
                 ]
+              },
+              {
+                "name": "Flensing Scarabs",
+                "id": "b7d7-3154-f231-6c5a",
+                "hidden": true,
+                "import": true,
+                "targetId": "1d7e-ed38-1b86-4d16",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "843e-7bf1-57f2-92e6",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 1
+                  }
+                ],
+                "collective": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "99fe-e963-391f-0700",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: Dark Harvest"
               }
             ],
             "selectionEntryGroups": [
@@ -26994,54 +27026,6 @@
                 ]
               }
             ],
-            "selectionEntries": [
-              {
-                "name": "Flensing Scarabs",
-                "id": "b7d7-3154-f231-6c5a",
-                "hidden": true,
-                "import": true,
-                "targetId": "1d7e-ed38-1b86-4d16",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "843e-7bf1-57f2-92e6",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 1
-                  }
-                ],
-                "collective": true,
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "99fe-e963-391f-0700",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: Dark Harvest"
-              }
-            ],
             "constraints": [
               {
                 "id": "f78e-5398-7c14-40ed",
@@ -27113,6 +27097,34 @@
                 "type": "profile"
               }
             ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Prime Unit",
+            "id": "77b3-cbbf-bd72-a750",
+            "hidden": false,
+            "import": true,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [
+              {
+                "name": "Common Prime Benefits",
+                "id": "c480-cbd2-ffe5-6ce0",
+                "hidden": false,
+                "import": true,
+                "targetId": "93f7-d7db-d7f0-2146",
+                "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Necron Prime Advantages",
+                "id": "c30e-e1a4-c774-e1d1",
+                "hidden": false,
+                "import": true,
+                "targetId": "5073-1810-10bf-dcc8",
+                "type": "selectionEntryGroup"
+              }
+            ]
           },
           {
             "name": "Charnel Displays (whole unit)",
@@ -27126,7 +27138,7 @@
                 "id": "bb07-8136-cf88-3de9",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -27163,34 +27175,6 @@
               }
             ],
             "comment": "Aeonic Sequela: Mark of the Flayer"
-          }
-        ],
-        "entryLinks": [
-          {
-            "name": "Prime Unit",
-            "id": "77b3-cbbf-bd72-a750",
-            "hidden": false,
-            "import": true,
-            "targetId": "3fa2-78b1-637f-7fb2",
-            "type": "selectionEntry",
-            "entryLinks": [
-              {
-                "name": "Common Prime Benefits",
-                "id": "c480-cbd2-ffe5-6ce0",
-                "hidden": false,
-                "import": true,
-                "targetId": "93f7-d7db-d7f0-2146",
-                "type": "selectionEntryGroup"
-              },
-              {
-                "name": "Necron Prime Advantages",
-                "id": "c30e-e1a4-c774-e1d1",
-                "hidden": false,
-                "import": true,
-                "targetId": "5073-1810-10bf-dcc8",
-                "type": "selectionEntryGroup"
-              }
-            ]
           }
         ],
         "infoLinks": [
@@ -27396,9 +27380,7 @@
                     "value": 1
                   }
                 ]
-              }
-            ],
-            "selectionEntries": [
+              },
               {
                 "name": "Flensing Scarabs",
                 "id": "3171-f5e0-8095-54f1",
@@ -27411,7 +27393,7 @@
                     "id": "3e3f-5d76-7e10-032d",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -27517,6 +27499,34 @@
                 "type": "profile"
               }
             ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Prime Unit",
+            "id": "b410-3255-d67c-9f57",
+            "hidden": false,
+            "import": true,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [
+              {
+                "name": "Common Prime Benefits",
+                "id": "a991-f5f2-956e-e8db",
+                "hidden": false,
+                "import": true,
+                "targetId": "93f7-d7db-d7f0-2146",
+                "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Necron Prime Advantages",
+                "id": "e9ee-62b7-d858-76c5",
+                "hidden": false,
+                "import": true,
+                "targetId": "5073-1810-10bf-dcc8",
+                "type": "selectionEntryGroup"
+              }
+            ]
           },
           {
             "name": "Charnel Displays (whole unit)",
@@ -27530,7 +27540,7 @@
                 "id": "eef2-7e45-7b31-ca0e",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -27567,34 +27577,6 @@
               }
             ],
             "comment": "Aeonic Sequela: Mark of the Flayer"
-          }
-        ],
-        "entryLinks": [
-          {
-            "name": "Prime Unit",
-            "id": "b410-3255-d67c-9f57",
-            "hidden": false,
-            "import": true,
-            "targetId": "3fa2-78b1-637f-7fb2",
-            "type": "selectionEntry",
-            "entryLinks": [
-              {
-                "name": "Common Prime Benefits",
-                "id": "a991-f5f2-956e-e8db",
-                "hidden": false,
-                "import": true,
-                "targetId": "93f7-d7db-d7f0-2146",
-                "type": "selectionEntryGroup"
-              },
-              {
-                "name": "Necron Prime Advantages",
-                "id": "e9ee-62b7-d858-76c5",
-                "hidden": false,
-                "import": true,
-                "targetId": "5073-1810-10bf-dcc8",
-                "type": "selectionEntryGroup"
-              }
-            ]
           }
         ],
         "infoLinks": [
@@ -27798,6 +27780,54 @@
                     "typeId": "a951-a772-7ce0-0b64"
                   }
                 ]
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Flensing Scarabs",
+                "id": "9b01-fbbc-0a15-62d1",
+                "hidden": true,
+                "import": true,
+                "targetId": "1d7e-ed38-1b86-4d16",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "22c4-ee58-c876-9025",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 1
+                  }
+                ],
+                "collective": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "99fe-e963-391f-0700",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: Dark Harvest"
               }
             ],
             "selectionEntryGroups": [
@@ -28030,54 +28060,6 @@
                 ]
               }
             ],
-            "selectionEntries": [
-              {
-                "name": "Flensing Scarabs",
-                "id": "9b01-fbbc-0a15-62d1",
-                "hidden": true,
-                "import": true,
-                "targetId": "1d7e-ed38-1b86-4d16",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "22c4-ee58-c876-9025",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 1
-                  }
-                ],
-                "collective": true,
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "99fe-e963-391f-0700",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: Dark Harvest"
-              }
-            ],
             "constraints": [
               {
                 "id": "6691-5b47-d0d2-1201",
@@ -28149,6 +28131,34 @@
                 "type": "profile"
               }
             ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Prime Unit",
+            "id": "9dd3-95d1-ac49-b142",
+            "hidden": false,
+            "import": true,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [
+              {
+                "name": "Common Prime Benefits",
+                "id": "626e-de26-b313-7ac0",
+                "hidden": false,
+                "import": true,
+                "targetId": "93f7-d7db-d7f0-2146",
+                "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Necron Prime Advantages",
+                "id": "47c2-fd9d-4c1b-d05c",
+                "hidden": false,
+                "import": true,
+                "targetId": "5073-1810-10bf-dcc8",
+                "type": "selectionEntryGroup"
+              }
+            ]
           },
           {
             "name": "Charnel Displays (whole unit)",
@@ -28162,7 +28172,7 @@
                 "id": "a6f2-2a85-53a8-e62b",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -28199,34 +28209,6 @@
               }
             ],
             "comment": "Aeonic Sequela: Mark of the Flayer"
-          }
-        ],
-        "entryLinks": [
-          {
-            "name": "Prime Unit",
-            "id": "9dd3-95d1-ac49-b142",
-            "hidden": false,
-            "import": true,
-            "targetId": "3fa2-78b1-637f-7fb2",
-            "type": "selectionEntry",
-            "entryLinks": [
-              {
-                "name": "Common Prime Benefits",
-                "id": "626e-de26-b313-7ac0",
-                "hidden": false,
-                "import": true,
-                "targetId": "93f7-d7db-d7f0-2146",
-                "type": "selectionEntryGroup"
-              },
-              {
-                "name": "Necron Prime Advantages",
-                "id": "47c2-fd9d-4c1b-d05c",
-                "hidden": false,
-                "import": true,
-                "targetId": "5073-1810-10bf-dcc8",
-                "type": "selectionEntryGroup"
-              }
-            ]
           }
         ],
         "infoLinks": [
@@ -28475,6 +28457,54 @@
                 ]
               }
             ],
+            "entryLinks": [
+              {
+                "name": "Flensing Scarabs",
+                "id": "7d82-a9dd-4735-c40e",
+                "hidden": true,
+                "import": true,
+                "targetId": "1d7e-ed38-1b86-4d16",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "d0e5-1511-c5ac-3b1e",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 1
+                  }
+                ],
+                "collective": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "99fe-e963-391f-0700",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: Dark Harvest"
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Warscythe may be exchanged for:",
@@ -28540,54 +28570,6 @@
                     "collective": true
                   }
                 ]
-              }
-            ],
-            "selectionEntries": [
-              {
-                "name": "Flensing Scarabs",
-                "id": "7d82-a9dd-4735-c40e",
-                "hidden": true,
-                "import": true,
-                "targetId": "1d7e-ed38-1b86-4d16",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "d0e5-1511-c5ac-3b1e",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 1
-                  }
-                ],
-                "collective": true,
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "99fe-e963-391f-0700",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: Dark Harvest"
               }
             ],
             "constraints": [
@@ -28661,6 +28643,34 @@
                 "type": "profile"
               }
             ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Prime Unit",
+            "id": "f202-0619-ceda-2cdb",
+            "hidden": false,
+            "import": true,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [
+              {
+                "name": "Common Prime Benefits",
+                "id": "1a14-a244-feef-4af1",
+                "hidden": false,
+                "import": true,
+                "targetId": "93f7-d7db-d7f0-2146",
+                "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Necron Prime Advantages",
+                "id": "b3c4-371b-4b15-a71e",
+                "hidden": false,
+                "import": true,
+                "targetId": "5073-1810-10bf-dcc8",
+                "type": "selectionEntryGroup"
+              }
+            ]
           },
           {
             "name": "Charnel Displays (whole unit)",
@@ -28674,7 +28684,7 @@
                 "id": "e982-22d5-4740-ece2",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -28711,34 +28721,6 @@
               }
             ],
             "comment": "Aeonic Sequela: Mark of the Flayer"
-          }
-        ],
-        "entryLinks": [
-          {
-            "name": "Prime Unit",
-            "id": "f202-0619-ceda-2cdb",
-            "hidden": false,
-            "import": true,
-            "targetId": "3fa2-78b1-637f-7fb2",
-            "type": "selectionEntry",
-            "entryLinks": [
-              {
-                "name": "Common Prime Benefits",
-                "id": "1a14-a244-feef-4af1",
-                "hidden": false,
-                "import": true,
-                "targetId": "93f7-d7db-d7f0-2146",
-                "type": "selectionEntryGroup"
-              },
-              {
-                "name": "Necron Prime Advantages",
-                "id": "b3c4-371b-4b15-a71e",
-                "hidden": false,
-                "import": true,
-                "targetId": "5073-1810-10bf-dcc8",
-                "type": "selectionEntryGroup"
-              }
-            ]
           }
         ],
         "infoLinks": [
@@ -28989,6 +28971,52 @@
                     ]
                   }
                 ]
+              },
+              {
+                "name": "Flensing Scarabs",
+                "id": "694d-3371-a46b-d348",
+                "hidden": true,
+                "import": true,
+                "targetId": "1d7e-ed38-1b86-4d16",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "d2a7-726f-b968-d282",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 1
+                  }
+                ],
+                "collective": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "99fe-e963-391f-0700",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: Dark Harvest"
               }
             ],
             "selectionEntryGroups": [
@@ -29056,54 +29084,6 @@
                     "collective": true
                   }
                 ]
-              }
-            ],
-            "selectionEntries": [
-              {
-                "name": "Flensing Scarabs",
-                "id": "694d-3371-a46b-d348",
-                "hidden": true,
-                "import": true,
-                "targetId": "1d7e-ed38-1b86-4d16",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "d2a7-726f-b968-d282",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 1
-                  }
-                ],
-                "collective": true,
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "99fe-e963-391f-0700",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: Dark Harvest"
               }
             ],
             "constraints": [
@@ -29177,6 +29157,34 @@
                 "type": "profile"
               }
             ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Prime Unit",
+            "id": "8e1b-d4bc-7f7f-818a",
+            "hidden": false,
+            "import": true,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [
+              {
+                "name": "Common Prime Benefits",
+                "id": "938e-68b6-3857-8b7e",
+                "hidden": false,
+                "import": true,
+                "targetId": "93f7-d7db-d7f0-2146",
+                "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Necron Prime Advantages",
+                "id": "875a-eec6-3a1b-54c7",
+                "hidden": false,
+                "import": true,
+                "targetId": "5073-1810-10bf-dcc8",
+                "type": "selectionEntryGroup"
+              }
+            ]
           },
           {
             "name": "Charnel Displays (whole unit)",
@@ -29190,7 +29198,7 @@
                 "id": "a97b-a052-9746-acad",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -29227,34 +29235,6 @@
               }
             ],
             "comment": "Aeonic Sequela: Mark of the Flayer"
-          }
-        ],
-        "entryLinks": [
-          {
-            "name": "Prime Unit",
-            "id": "8e1b-d4bc-7f7f-818a",
-            "hidden": false,
-            "import": true,
-            "targetId": "3fa2-78b1-637f-7fb2",
-            "type": "selectionEntry",
-            "entryLinks": [
-              {
-                "name": "Common Prime Benefits",
-                "id": "938e-68b6-3857-8b7e",
-                "hidden": false,
-                "import": true,
-                "targetId": "93f7-d7db-d7f0-2146",
-                "type": "selectionEntryGroup"
-              },
-              {
-                "name": "Necron Prime Advantages",
-                "id": "875a-eec6-3a1b-54c7",
-                "hidden": false,
-                "import": true,
-                "targetId": "5073-1810-10bf-dcc8",
-                "type": "selectionEntryGroup"
-              }
-            ]
           }
         ],
         "infoLinks": [
@@ -29823,9 +29803,7 @@
                     "value": 1
                   }
                 ]
-              }
-            ],
-            "selectionEntries": [
+              },
               {
                 "name": "Flensing Scarabs",
                 "id": "5b09-641e-eac5-1409",
@@ -29838,7 +29816,7 @@
                     "id": "c5c3-8a3a-bcb0-b387",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -30234,6 +30212,54 @@
                 ]
               }
             ],
+            "entryLinks": [
+              {
+                "name": "Flensing Scarabs",
+                "id": "b4a3-b783-5463-c131",
+                "hidden": true,
+                "import": true,
+                "targetId": "1d7e-ed38-1b86-4d16",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "4484-b230-3957-8846",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 1
+                  }
+                ],
+                "collective": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "99fe-e963-391f-0700",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: Dark Harvest"
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Pair of Hyperphase Threshers may be exchanged for:",
@@ -30334,54 +30360,6 @@
                 ]
               }
             ],
-            "selectionEntries": [
-              {
-                "name": "Flensing Scarabs",
-                "id": "b4a3-b783-5463-c131",
-                "hidden": true,
-                "import": true,
-                "targetId": "1d7e-ed38-1b86-4d16",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "4484-b230-3957-8846",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 1
-                  }
-                ],
-                "collective": true,
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "99fe-e963-391f-0700",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: Dark Harvest"
-              }
-            ],
             "constraints": [
               {
                 "id": "ae44-60d5-9b46-fe94",
@@ -30453,6 +30431,34 @@
                 "type": "profile"
               }
             ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Prime Unit",
+            "id": "0d94-4698-944b-678d",
+            "hidden": false,
+            "import": true,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [
+              {
+                "name": "Common Prime Benefits",
+                "id": "fa93-b90d-b3fc-a366",
+                "hidden": false,
+                "import": true,
+                "targetId": "93f7-d7db-d7f0-2146",
+                "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Necron Prime Advantages",
+                "id": "7abf-ae07-30cf-2a65",
+                "hidden": false,
+                "import": true,
+                "targetId": "5073-1810-10bf-dcc8",
+                "type": "selectionEntryGroup"
+              }
+            ]
           },
           {
             "name": "Charnel Displays (whole unit)",
@@ -30466,7 +30472,7 @@
                 "id": "eeca-56a8-daef-691b",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -30516,7 +30522,7 @@
                 "id": "3f4f-e23a-452b-5057",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -30548,34 +30554,6 @@
               }
             ],
             "comment": "Aeonic Sequela: Cult of Annihilation"
-          }
-        ],
-        "entryLinks": [
-          {
-            "name": "Prime Unit",
-            "id": "0d94-4698-944b-678d",
-            "hidden": false,
-            "import": true,
-            "targetId": "3fa2-78b1-637f-7fb2",
-            "type": "selectionEntry",
-            "entryLinks": [
-              {
-                "name": "Common Prime Benefits",
-                "id": "fa93-b90d-b3fc-a366",
-                "hidden": false,
-                "import": true,
-                "targetId": "93f7-d7db-d7f0-2146",
-                "type": "selectionEntryGroup"
-              },
-              {
-                "name": "Necron Prime Advantages",
-                "id": "7abf-ae07-30cf-2a65",
-                "hidden": false,
-                "import": true,
-                "targetId": "5073-1810-10bf-dcc8",
-                "type": "selectionEntryGroup"
-              }
-            ]
           }
         ],
         "infoLinks": [
@@ -31544,6 +31522,54 @@
                 ]
               }
             ],
+            "entryLinks": [
+              {
+                "name": "Flensing Scarabs",
+                "id": "fb3e-984d-2095-bbb6",
+                "hidden": true,
+                "import": true,
+                "targetId": "1d7e-ed38-1b86-4d16",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "fd27-1456-2fc3-ef97",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 1
+                  }
+                ],
+                "collective": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "99fe-e963-391f-0700",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: Dark Harvest"
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Gauss Flayer may be exchanged for:",
@@ -31644,54 +31670,6 @@
                 ]
               }
             ],
-            "selectionEntries": [
-              {
-                "name": "Flensing Scarabs",
-                "id": "fb3e-984d-2095-bbb6",
-                "hidden": true,
-                "import": true,
-                "targetId": "1d7e-ed38-1b86-4d16",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "fd27-1456-2fc3-ef97",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 1
-                  }
-                ],
-                "collective": true,
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "99fe-e963-391f-0700",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: Dark Harvest"
-              }
-            ],
             "constraints": [
               {
                 "id": "9baf-99d9-d1c1-72bf",
@@ -31782,6 +31760,34 @@
                 "type": "profile"
               }
             ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Prime Unit",
+            "id": "61cc-5dad-3e41-1719",
+            "hidden": false,
+            "import": true,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [
+              {
+                "name": "Common Prime Benefits",
+                "id": "74de-876b-8498-f6db",
+                "hidden": false,
+                "import": true,
+                "targetId": "93f7-d7db-d7f0-2146",
+                "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Necron Prime Advantages",
+                "id": "d949-fa6e-4ba4-8a78",
+                "hidden": false,
+                "import": true,
+                "targetId": "5073-1810-10bf-dcc8",
+                "type": "selectionEntryGroup"
+              }
+            ]
           },
           {
             "name": "Charnel Displays (whole unit)",
@@ -31795,7 +31801,7 @@
                 "id": "6b8e-72f6-e338-9d1d",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -31832,34 +31838,6 @@
               }
             ],
             "comment": "Aeonic Sequela: Mark of the Flayer"
-          }
-        ],
-        "entryLinks": [
-          {
-            "name": "Prime Unit",
-            "id": "61cc-5dad-3e41-1719",
-            "hidden": false,
-            "import": true,
-            "targetId": "3fa2-78b1-637f-7fb2",
-            "type": "selectionEntry",
-            "entryLinks": [
-              {
-                "name": "Common Prime Benefits",
-                "id": "74de-876b-8498-f6db",
-                "hidden": false,
-                "import": true,
-                "targetId": "93f7-d7db-d7f0-2146",
-                "type": "selectionEntryGroup"
-              },
-              {
-                "name": "Necron Prime Advantages",
-                "id": "d949-fa6e-4ba4-8a78",
-                "hidden": false,
-                "import": true,
-                "targetId": "5073-1810-10bf-dcc8",
-                "type": "selectionEntryGroup"
-              }
-            ]
           }
         ],
         "infoLinks": [
@@ -32059,6 +32037,54 @@
                 ]
               }
             ],
+            "entryLinks": [
+              {
+                "name": "Flensing Scarabs",
+                "id": "edef-f244-31aa-0a8d",
+                "hidden": true,
+                "import": true,
+                "targetId": "1d7e-ed38-1b86-4d16",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "1b4c-69f8-a7d5-92c3",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 1
+                  }
+                ],
+                "collective": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "99fe-e963-391f-0700",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: Dark Harvest"
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Gauss Blaster may be exchanged for:",
@@ -32192,54 +32218,6 @@
                 ]
               }
             ],
-            "selectionEntries": [
-              {
-                "name": "Flensing Scarabs",
-                "id": "edef-f244-31aa-0a8d",
-                "hidden": true,
-                "import": true,
-                "targetId": "1d7e-ed38-1b86-4d16",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "1b4c-69f8-a7d5-92c3",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 1
-                  }
-                ],
-                "collective": true,
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "99fe-e963-391f-0700",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: Dark Harvest"
-              }
-            ],
             "constraints": [
               {
                 "id": "e5af-c519-25e8-08bd",
@@ -32311,6 +32289,34 @@
                 "type": "profile"
               }
             ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Prime Unit",
+            "id": "f55f-5c00-b1b5-5674",
+            "hidden": false,
+            "import": true,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [
+              {
+                "name": "Common Prime Benefits",
+                "id": "408b-4023-eb7a-c8c4",
+                "hidden": false,
+                "import": true,
+                "targetId": "93f7-d7db-d7f0-2146",
+                "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Necron Prime Advantages",
+                "id": "5820-68cd-9196-e4cb",
+                "hidden": false,
+                "import": true,
+                "targetId": "5073-1810-10bf-dcc8",
+                "type": "selectionEntryGroup"
+              }
+            ]
           },
           {
             "name": "Charnel Displays (whole unit)",
@@ -32324,7 +32330,7 @@
                 "id": "3a99-c2df-b9d5-f19a",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -32361,34 +32367,6 @@
               }
             ],
             "comment": "Aeonic Sequela: Mark of the Flayer"
-          }
-        ],
-        "entryLinks": [
-          {
-            "name": "Prime Unit",
-            "id": "f55f-5c00-b1b5-5674",
-            "hidden": false,
-            "import": true,
-            "targetId": "3fa2-78b1-637f-7fb2",
-            "type": "selectionEntry",
-            "entryLinks": [
-              {
-                "name": "Common Prime Benefits",
-                "id": "408b-4023-eb7a-c8c4",
-                "hidden": false,
-                "import": true,
-                "targetId": "93f7-d7db-d7f0-2146",
-                "type": "selectionEntryGroup"
-              },
-              {
-                "name": "Necron Prime Advantages",
-                "id": "5820-68cd-9196-e4cb",
-                "hidden": false,
-                "import": true,
-                "targetId": "5073-1810-10bf-dcc8",
-                "type": "selectionEntryGroup"
-              }
-            ]
           }
         ],
         "infoLinks": [
@@ -34297,6 +34275,52 @@
                     "value": 1
                   }
                 ]
+              },
+              {
+                "name": "Flensing Scarabs",
+                "id": "acb2-e309-8a61-5365",
+                "hidden": true,
+                "import": true,
+                "targetId": "1d7e-ed38-1b86-4d16",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "6e5e-7728-8431-b1eb",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 1
+                  }
+                ],
+                "collective": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "99fe-e963-391f-0700",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: Dark Harvest"
               }
             ],
             "selectionEntryGroups": [
@@ -34423,54 +34447,6 @@
                 ]
               }
             ],
-            "selectionEntries": [
-              {
-                "name": "Flensing Scarabs",
-                "id": "acb2-e309-8a61-5365",
-                "hidden": true,
-                "import": true,
-                "targetId": "1d7e-ed38-1b86-4d16",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "6e5e-7728-8431-b1eb",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 1
-                  }
-                ],
-                "collective": true,
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "99fe-e963-391f-0700",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: Dark Harvest"
-              }
-            ],
             "constraints": [
               {
                 "id": "d9cf-fb23-8224-247c",
@@ -34542,6 +34518,34 @@
                 "type": "profile"
               }
             ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Prime Unit",
+            "id": "75da-e6f5-0793-da5d",
+            "hidden": false,
+            "import": true,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [
+              {
+                "name": "Common Prime Benefits",
+                "id": "d9eb-701c-394e-21ec",
+                "hidden": false,
+                "import": true,
+                "targetId": "93f7-d7db-d7f0-2146",
+                "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Necron Prime Advantages",
+                "id": "5381-a4e1-40eb-f286",
+                "hidden": false,
+                "import": true,
+                "targetId": "5073-1810-10bf-dcc8",
+                "type": "selectionEntryGroup"
+              }
+            ]
           },
           {
             "name": "Charnel Displays (whole unit)",
@@ -34555,7 +34559,7 @@
                 "id": "8253-ea1d-2100-c772",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -34605,7 +34609,7 @@
                 "id": "5d71-8b85-8b31-da1e",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -34637,34 +34641,6 @@
               }
             ],
             "comment": "Aeonic Sequela: Cult of Annihilation"
-          }
-        ],
-        "entryLinks": [
-          {
-            "name": "Prime Unit",
-            "id": "75da-e6f5-0793-da5d",
-            "hidden": false,
-            "import": true,
-            "targetId": "3fa2-78b1-637f-7fb2",
-            "type": "selectionEntry",
-            "entryLinks": [
-              {
-                "name": "Common Prime Benefits",
-                "id": "d9eb-701c-394e-21ec",
-                "hidden": false,
-                "import": true,
-                "targetId": "93f7-d7db-d7f0-2146",
-                "type": "selectionEntryGroup"
-              },
-              {
-                "name": "Necron Prime Advantages",
-                "id": "5381-a4e1-40eb-f286",
-                "hidden": false,
-                "import": true,
-                "targetId": "5073-1810-10bf-dcc8",
-                "type": "selectionEntryGroup"
-              }
-            ]
           }
         ],
         "infoLinks": [
@@ -35226,6 +35202,52 @@
                     "value": 1
                   }
                 ]
+              },
+              {
+                "name": "Flensing Scarabs",
+                "id": "8657-8202-b0c7-ab42",
+                "hidden": true,
+                "import": true,
+                "targetId": "1d7e-ed38-1b86-4d16",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "e2a1-07a6-532e-1a18",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 1
+                  }
+                ],
+                "collective": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "99fe-e963-391f-0700",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: Dark Harvest"
               }
             ],
             "selectionEntryGroups": [
@@ -35351,54 +35373,6 @@
                 ]
               }
             ],
-            "selectionEntries": [
-              {
-                "name": "Flensing Scarabs",
-                "id": "8657-8202-b0c7-ab42",
-                "hidden": true,
-                "import": true,
-                "targetId": "1d7e-ed38-1b86-4d16",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "e2a1-07a6-532e-1a18",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 1
-                  }
-                ],
-                "collective": true,
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "99fe-e963-391f-0700",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: Dark Harvest"
-              }
-            ],
             "constraints": [
               {
                 "id": "00ef-be3d-45aa-0268",
@@ -35470,6 +35444,34 @@
                 "type": "profile"
               }
             ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Prime Unit",
+            "id": "47ea-a62b-a664-3ab5",
+            "hidden": false,
+            "import": true,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [
+              {
+                "name": "Common Prime Benefits",
+                "id": "642c-0152-e276-525d",
+                "hidden": false,
+                "import": true,
+                "targetId": "93f7-d7db-d7f0-2146",
+                "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Necron Prime Advantages",
+                "id": "e264-8e12-2d3d-572e",
+                "hidden": false,
+                "import": true,
+                "targetId": "5073-1810-10bf-dcc8",
+                "type": "selectionEntryGroup"
+              }
+            ]
           },
           {
             "name": "Charnel Displays (whole unit)",
@@ -35483,7 +35485,7 @@
                 "id": "dfd5-46c8-3bbe-e22f",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -35533,7 +35535,7 @@
                 "id": "eb78-a8f0-a9b0-401a",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -35565,34 +35567,6 @@
               }
             ],
             "comment": "Aeonic Sequela: Cult of Annihilation"
-          }
-        ],
-        "entryLinks": [
-          {
-            "name": "Prime Unit",
-            "id": "47ea-a62b-a664-3ab5",
-            "hidden": false,
-            "import": true,
-            "targetId": "3fa2-78b1-637f-7fb2",
-            "type": "selectionEntry",
-            "entryLinks": [
-              {
-                "name": "Common Prime Benefits",
-                "id": "642c-0152-e276-525d",
-                "hidden": false,
-                "import": true,
-                "targetId": "93f7-d7db-d7f0-2146",
-                "type": "selectionEntryGroup"
-              },
-              {
-                "name": "Necron Prime Advantages",
-                "id": "e264-8e12-2d3d-572e",
-                "hidden": false,
-                "import": true,
-                "targetId": "5073-1810-10bf-dcc8",
-                "type": "selectionEntryGroup"
-              }
-            ]
           }
         ],
         "infoLinks": [
@@ -35959,6 +35933,45 @@
         ]
       },
       {
+        "name": "Phase Shifter (Awoken Vaults)",
+        "id": "9125-3b14-63a8-63a5",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "publicationId": "776f-af6b-03b7-2524",
+        "page": 93,
+        "profiles": [
+          {
+            "name": "Phase Shifter",
+            "id": "13ce-df46-b234-7b46",
+            "hidden": false,
+            "typeId": "5ec5-e0c3-1701-6f16",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Summary",
+                "$text": "",
+                "typeId": "8e7d-a0ae-fd85-983c"
+              },
+              {
+                "name": "Description",
+                "$text": "A model with a Phase Shifter has a 4+ Invulnerable save and gains the Phasing Trait.",
+                "typeId": "9944-2f6d-d61b-03b5"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Phasing",
+            "id": "5a78-0ec5-a328-8ef5",
+            "hidden": false,
+            "targetId": "7b46-daf7-92ad-8b4f",
+            "type": "profile"
+          }
+        ]
+      },
+      {
         "name": "Annihilation Barge",
         "id": "ca9d-b568-ca1c-e92d",
         "hidden": false,
@@ -36106,6 +36119,54 @@
                     "typeId": "a951-a772-7ce0-0b64"
                   }
                 ]
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Flensing Scarabs",
+                "id": "e192-796f-93ba-dd7c",
+                "hidden": true,
+                "import": true,
+                "targetId": "1d7e-ed38-1b86-4d16",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "f084-9087-60a9-1908",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 1
+                  }
+                ],
+                "collective": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "99fe-e963-391f-0700",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: Dark Harvest"
               }
             ],
             "selectionEntryGroups": [
@@ -36293,54 +36354,6 @@
                 ]
               }
             ],
-            "selectionEntries": [
-              {
-                "name": "Flensing Scarabs",
-                "id": "e192-796f-93ba-dd7c",
-                "hidden": true,
-                "import": true,
-                "targetId": "1d7e-ed38-1b86-4d16",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "f084-9087-60a9-1908",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 1
-                  }
-                ],
-                "collective": true,
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "99fe-e963-391f-0700",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: Dark Harvest"
-              }
-            ],
             "constraints": [
               {
                 "id": "3eb7-796a-82f5-e32e",
@@ -36412,6 +36425,34 @@
                 "type": "profile"
               }
             ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Prime Unit",
+            "id": "a337-2d35-8972-4ed0",
+            "hidden": false,
+            "import": true,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [
+              {
+                "name": "Common Prime Benefits",
+                "id": "2aa2-627f-b8e0-b03a",
+                "hidden": false,
+                "import": true,
+                "targetId": "93f7-d7db-d7f0-2146",
+                "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Necron Prime Advantages",
+                "id": "e7d5-db4d-ad0f-d0b8",
+                "hidden": false,
+                "import": true,
+                "targetId": "5073-1810-10bf-dcc8",
+                "type": "selectionEntryGroup"
+              }
+            ]
           },
           {
             "name": "Charnel Displays (whole unit)",
@@ -36425,7 +36466,7 @@
                 "id": "68d5-3e29-b3ec-df3d",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -36465,22 +36506,30 @@
           },
           {
             "name": "Phase Shifter (Awoken Vaults)",
-            "id": "5897-e459-ef22-beb3",
+            "id": "2f0a-8a44-1383-07c4",
             "hidden": true,
             "import": true,
-            "targetId": "fcb9-ed67-f04e-e53a",
+            "targetId": "9125-3b14-63a8-63a5",
             "type": "selectionEntry",
+            "costs": [
+              {
+                "name": "Point(s)",
+                "typeId": "9893-c379-920b-8982",
+                "value": 40
+              }
+            ],
+            "comment": "Aeonic Sequela: Awoken Vaults",
             "constraints": [
               {
-                "id": "7634-1a5b-ec6f-0bf4",
+                "id": "0e12-c016-653c-86ce",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               },
               {
-                "id": "d04f-55eb-c75a-341e",
+                "id": "41b0-5aee-54d0-f676",
                 "field": "selections",
                 "scope": "roster",
                 "shared": true,
@@ -36490,19 +36539,7 @@
                 "includeChildSelections": true
               }
             ],
-            "costs": [
-              {
-                "name": "Point(s)",
-                "typeId": "9893-c379-920b-8982",
-                "value": 40
-              }
-            ],
             "modifiers": [
-              {
-                "field": "name",
-                "type": "set",
-                "value": "Phase Shifter (Awoken Vaults)"
-              },
               {
                 "field": "hidden",
                 "type": "set",
@@ -36519,35 +36556,6 @@
                     "value": 1
                   }
                 ]
-              }
-            ],
-            "comment": "Aeonic Sequela: Awoken Vaults"
-          }
-        ],
-        "entryLinks": [
-          {
-            "name": "Prime Unit",
-            "id": "a337-2d35-8972-4ed0",
-            "hidden": false,
-            "import": true,
-            "targetId": "3fa2-78b1-637f-7fb2",
-            "type": "selectionEntry",
-            "entryLinks": [
-              {
-                "name": "Common Prime Benefits",
-                "id": "2aa2-627f-b8e0-b03a",
-                "hidden": false,
-                "import": true,
-                "targetId": "93f7-d7db-d7f0-2146",
-                "type": "selectionEntryGroup"
-              },
-              {
-                "name": "Necron Prime Advantages",
-                "id": "e7d5-db4d-ad0f-d0b8",
-                "hidden": false,
-                "import": true,
-                "targetId": "5073-1810-10bf-dcc8",
-                "type": "selectionEntryGroup"
               }
             ]
           }
@@ -37446,6 +37454,34 @@
                 "type": "profile"
               }
             ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Prime Unit",
+            "id": "25e5-be7a-4b79-6ad7",
+            "hidden": false,
+            "import": true,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [
+              {
+                "name": "Common Prime Benefits",
+                "id": "e49d-3f9d-a213-faf3",
+                "hidden": false,
+                "import": true,
+                "targetId": "93f7-d7db-d7f0-2146",
+                "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Necron Prime Advantages",
+                "id": "751a-d308-e853-1cda",
+                "hidden": false,
+                "import": true,
+                "targetId": "5073-1810-10bf-dcc8",
+                "type": "selectionEntryGroup"
+              }
+            ]
           },
           {
             "name": "Charnel Displays (whole unit)",
@@ -37459,7 +37495,7 @@
                 "id": "6ec6-7fa7-a089-64a8",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -37496,34 +37532,6 @@
               }
             ],
             "comment": "Aeonic Sequela: Mark of the Flayer"
-          }
-        ],
-        "entryLinks": [
-          {
-            "name": "Prime Unit",
-            "id": "25e5-be7a-4b79-6ad7",
-            "hidden": false,
-            "import": true,
-            "targetId": "3fa2-78b1-637f-7fb2",
-            "type": "selectionEntry",
-            "entryLinks": [
-              {
-                "name": "Common Prime Benefits",
-                "id": "e49d-3f9d-a213-faf3",
-                "hidden": false,
-                "import": true,
-                "targetId": "93f7-d7db-d7f0-2146",
-                "type": "selectionEntryGroup"
-              },
-              {
-                "name": "Necron Prime Advantages",
-                "id": "751a-d308-e853-1cda",
-                "hidden": false,
-                "import": true,
-                "targetId": "5073-1810-10bf-dcc8",
-                "type": "selectionEntryGroup"
-              }
-            ]
           }
         ],
         "infoLinks": [
@@ -39245,66 +39253,6 @@
                 "value": 1
               }
             ]
-          },
-          {
-            "name": "Phase Shifter (Awoken Vaults)",
-            "id": "4515-05aa-0b22-fc34",
-            "hidden": true,
-            "import": true,
-            "targetId": "fcb9-ed67-f04e-e53a",
-            "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "a784-2636-350f-f1c3",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              },
-              {
-                "id": "23d8-d2ac-7696-ea81",
-                "field": "selections",
-                "scope": "roster",
-                "shared": true,
-                "type": "max",
-                "value": 1,
-                "includeChildForces": true,
-                "includeChildSelections": true
-              }
-            ],
-            "costs": [
-              {
-                "name": "Point(s)",
-                "typeId": "9893-c379-920b-8982",
-                "value": 40
-              }
-            ],
-            "modifiers": [
-              {
-                "field": "name",
-                "type": "set",
-                "value": "Phase Shifter (Awoken Vaults)"
-              },
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": false,
-                "conditions": [
-                  {
-                    "childId": "bc24-05c8-e783-2274",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ],
-            "comment": "Aeonic Sequela: Awoken Vaults"
           }
         ],
         "entryLinks": [
@@ -39331,6 +39279,61 @@
                 "import": true,
                 "targetId": "5073-1810-10bf-dcc8",
                 "type": "selectionEntryGroup"
+              }
+            ]
+          },
+          {
+            "name": "Phase Shifter (Awoken Vaults)",
+            "id": "cf62-c952-0190-e360",
+            "hidden": true,
+            "import": true,
+            "targetId": "9125-3b14-63a8-63a5",
+            "type": "selectionEntry",
+            "costs": [
+              {
+                "name": "Point(s)",
+                "typeId": "9893-c379-920b-8982",
+                "value": 40
+              }
+            ],
+            "comment": "Aeonic Sequela: Awoken Vaults",
+            "constraints": [
+              {
+                "id": "f0ea-ce3c-d42d-08aa",
+                "field": "selections",
+                "scope": "parent",
+                "shared": false,
+                "type": "max",
+                "value": 1
+              },
+              {
+                "id": "aa3c-4b0a-5a52-411d",
+                "field": "selections",
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1,
+                "includeChildForces": true,
+                "includeChildSelections": true
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "bc24-05c8-e783-2274",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -40025,6 +40028,52 @@
                     "value": 1
                   }
                 ]
+              },
+              {
+                "name": "Flensing Scarabs",
+                "id": "096a-deec-f372-3f8a",
+                "hidden": true,
+                "import": true,
+                "targetId": "1d7e-ed38-1b86-4d16",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "82a9-6920-553d-1e01",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 1
+                  }
+                ],
+                "collective": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "99fe-e963-391f-0700",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: Dark Harvest"
               }
             ],
             "selectionEntryGroups": [
@@ -40060,54 +40109,6 @@
                     "collective": true
                   }
                 ]
-              }
-            ],
-            "selectionEntries": [
-              {
-                "name": "Flensing Scarabs",
-                "id": "096a-deec-f372-3f8a",
-                "hidden": true,
-                "import": true,
-                "targetId": "1d7e-ed38-1b86-4d16",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "82a9-6920-553d-1e01",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 1
-                  }
-                ],
-                "collective": true,
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "99fe-e963-391f-0700",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: Dark Harvest"
               }
             ],
             "constraints": [
@@ -40181,6 +40182,34 @@
                 "type": "profile"
               }
             ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Prime Unit",
+            "id": "43ba-607f-9efc-4770",
+            "hidden": false,
+            "import": true,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [
+              {
+                "name": "Common Prime Benefits",
+                "id": "0e5e-e12b-7b13-5969",
+                "hidden": false,
+                "import": true,
+                "targetId": "93f7-d7db-d7f0-2146",
+                "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Necron Prime Advantages",
+                "id": "85eb-a302-1ceb-ea4e",
+                "hidden": false,
+                "import": true,
+                "targetId": "5073-1810-10bf-dcc8",
+                "type": "selectionEntryGroup"
+              }
+            ]
           },
           {
             "name": "Charnel Displays (whole unit)",
@@ -40194,7 +40223,7 @@
                 "id": "7b8d-40d3-0ff0-148c",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -40231,34 +40260,6 @@
               }
             ],
             "comment": "Aeonic Sequela: Mark of the Flayer"
-          }
-        ],
-        "entryLinks": [
-          {
-            "name": "Prime Unit",
-            "id": "43ba-607f-9efc-4770",
-            "hidden": false,
-            "import": true,
-            "targetId": "3fa2-78b1-637f-7fb2",
-            "type": "selectionEntry",
-            "entryLinks": [
-              {
-                "name": "Common Prime Benefits",
-                "id": "0e5e-e12b-7b13-5969",
-                "hidden": false,
-                "import": true,
-                "targetId": "93f7-d7db-d7f0-2146",
-                "type": "selectionEntryGroup"
-              },
-              {
-                "name": "Necron Prime Advantages",
-                "id": "85eb-a302-1ceb-ea4e",
-                "hidden": false,
-                "import": true,
-                "targetId": "5073-1810-10bf-dcc8",
-                "type": "selectionEntryGroup"
-              }
-            ]
           }
         ],
         "infoLinks": [
@@ -40561,9 +40562,7 @@
                     "value": 1
                   }
                 ]
-              }
-            ],
-            "selectionEntries": [
+              },
               {
                 "name": "Flensing Scarabs",
                 "id": "0eb4-9aad-6d3d-1c37",
@@ -40576,7 +40575,7 @@
                     "id": "5c58-5e9c-b8e8-02c0",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -40682,6 +40681,34 @@
                 "type": "profile"
               }
             ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Prime Unit",
+            "id": "59ff-28d5-e58d-6323",
+            "hidden": false,
+            "import": true,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [
+              {
+                "name": "Common Prime Benefits",
+                "id": "1c92-ed3d-0a54-ca45",
+                "hidden": false,
+                "import": true,
+                "targetId": "93f7-d7db-d7f0-2146",
+                "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Necron Prime Advantages",
+                "id": "b703-c28c-a007-820c",
+                "hidden": false,
+                "import": true,
+                "targetId": "5073-1810-10bf-dcc8",
+                "type": "selectionEntryGroup"
+              }
+            ]
           },
           {
             "name": "Charnel Displays (whole unit)",
@@ -40695,7 +40722,7 @@
                 "id": "28cb-6392-e7cb-cf9c",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -40745,7 +40772,7 @@
                 "id": "bd23-ea63-f310-b9a4",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -40777,34 +40804,6 @@
               }
             ],
             "comment": "Aeonic Sequela: Cult of Annihilation"
-          }
-        ],
-        "entryLinks": [
-          {
-            "name": "Prime Unit",
-            "id": "59ff-28d5-e58d-6323",
-            "hidden": false,
-            "import": true,
-            "targetId": "3fa2-78b1-637f-7fb2",
-            "type": "selectionEntry",
-            "entryLinks": [
-              {
-                "name": "Common Prime Benefits",
-                "id": "1c92-ed3d-0a54-ca45",
-                "hidden": false,
-                "import": true,
-                "targetId": "93f7-d7db-d7f0-2146",
-                "type": "selectionEntryGroup"
-              },
-              {
-                "name": "Necron Prime Advantages",
-                "id": "b703-c28c-a007-820c",
-                "hidden": false,
-                "import": true,
-                "targetId": "5073-1810-10bf-dcc8",
-                "type": "selectionEntryGroup"
-              }
-            ]
           }
         ],
         "infoLinks": [
@@ -42634,6 +42633,54 @@
                 ]
               }
             ],
+            "entryLinks": [
+              {
+                "name": "Flensing Scarabs",
+                "id": "410e-d46d-b9b4-aca5",
+                "hidden": true,
+                "import": true,
+                "targetId": "1d7e-ed38-1b86-4d16",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "4d53-3493-480f-767c",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 1
+                  }
+                ],
+                "collective": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "99fe-e963-391f-0700",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: Dark Harvest"
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Twin Gauss Blaster may be exchanged for:",
@@ -42757,54 +42804,6 @@
                 ]
               }
             ],
-            "selectionEntries": [
-              {
-                "name": "Flensing Scarabs",
-                "id": "410e-d46d-b9b4-aca5",
-                "hidden": true,
-                "import": true,
-                "targetId": "1d7e-ed38-1b86-4d16",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "4d53-3493-480f-767c",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 1
-                  }
-                ],
-                "collective": true,
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "99fe-e963-391f-0700",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: Dark Harvest"
-              }
-            ],
             "constraints": [
               {
                 "id": "e3ed-a12b-62c5-51e3",
@@ -42876,56 +42875,6 @@
                 "type": "profile"
               }
             ]
-          },
-          {
-            "name": "Charnel Displays (whole unit)",
-            "id": "875a-62ea-4955-8d7d",
-            "hidden": true,
-            "import": true,
-            "targetId": "ec5f-db9d-01fc-f1c6",
-            "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "3776-c854-9b2b-ba7b",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "costs": [
-              {
-                "name": "Point(s)",
-                "typeId": "9893-c379-920b-8982",
-                "value": 10
-              }
-            ],
-            "modifiers": [
-              {
-                "field": "name",
-                "type": "set",
-                "value": "Charnel Displays (whole unit)"
-              },
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": false,
-                "conditions": [
-                  {
-                    "childId": "ee0f-3a5f-f017-4660",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ],
-            "comment": "Aeonic Sequela: Mark of the Flayer"
           }
         ],
         "entryLinks": [
@@ -43018,6 +42967,56 @@
                 "value": "Nebuloscope (whole unit)"
               }
             ]
+          },
+          {
+            "name": "Charnel Displays (whole unit)",
+            "id": "875a-62ea-4955-8d7d",
+            "hidden": true,
+            "import": true,
+            "targetId": "ec5f-db9d-01fc-f1c6",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "3776-c854-9b2b-ba7b",
+                "field": "selections",
+                "scope": "parent",
+                "shared": false,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [
+              {
+                "name": "Point(s)",
+                "typeId": "9893-c379-920b-8982",
+                "value": 10
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Charnel Displays (whole unit)"
+              },
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "ee0f-3a5f-f017-4660",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "comment": "Aeonic Sequela: Mark of the Flayer"
           }
         ],
         "infoLinks": [
@@ -43372,6 +43371,52 @@
                     "value": 1
                   }
                 ]
+              },
+              {
+                "name": "Flensing Scarabs",
+                "id": "3d91-453d-36c6-3e5e",
+                "hidden": true,
+                "import": true,
+                "targetId": "1d7e-ed38-1b86-4d16",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "e322-474b-61a1-3857",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": false,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 1
+                  }
+                ],
+                "collective": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "99fe-e963-391f-0700",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "comment": "Aeonic Sequela: Dark Harvest"
               }
             ],
             "selectionEntryGroups": [
@@ -43468,54 +43513,6 @@
                 ]
               }
             ],
-            "selectionEntries": [
-              {
-                "name": "Flensing Scarabs",
-                "id": "3d91-453d-36c6-3e5e",
-                "hidden": true,
-                "import": true,
-                "targetId": "1d7e-ed38-1b86-4d16",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "e322-474b-61a1-3857",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 1
-                  }
-                ],
-                "collective": true,
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "childId": "99fe-e963-391f-0700",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "comment": "Aeonic Sequela: Dark Harvest"
-              }
-            ],
             "constraints": [
               {
                 "id": "cc1c-b980-d37d-9ccd",
@@ -43587,6 +43584,34 @@
                 "type": "profile"
               }
             ]
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Prime Unit",
+            "id": "64d9-01bb-deda-f5ca",
+            "hidden": false,
+            "import": true,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [
+              {
+                "name": "Common Prime Benefits",
+                "id": "7ac8-fb42-4a2d-c9a6",
+                "hidden": false,
+                "import": true,
+                "targetId": "93f7-d7db-d7f0-2146",
+                "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Necron Prime Advantages",
+                "id": "b0cc-20f4-24ad-9b1f",
+                "hidden": false,
+                "import": true,
+                "targetId": "5073-1810-10bf-dcc8",
+                "type": "selectionEntryGroup"
+              }
+            ]
           },
           {
             "name": "Charnel Displays (whole unit)",
@@ -43600,7 +43625,7 @@
                 "id": "7948-8f4a-66a0-6d41",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -43650,7 +43675,7 @@
                 "id": "6d3e-d0eb-9be1-67e1",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -43682,34 +43707,6 @@
               }
             ],
             "comment": "Aeonic Sequela: Cult of Annihilation"
-          }
-        ],
-        "entryLinks": [
-          {
-            "name": "Prime Unit",
-            "id": "64d9-01bb-deda-f5ca",
-            "hidden": false,
-            "import": true,
-            "targetId": "3fa2-78b1-637f-7fb2",
-            "type": "selectionEntry",
-            "entryLinks": [
-              {
-                "name": "Common Prime Benefits",
-                "id": "7ac8-fb42-4a2d-c9a6",
-                "hidden": false,
-                "import": true,
-                "targetId": "93f7-d7db-d7f0-2146",
-                "type": "selectionEntryGroup"
-              },
-              {
-                "name": "Necron Prime Advantages",
-                "id": "b0cc-20f4-24ad-9b1f",
-                "hidden": false,
-                "import": true,
-                "targetId": "5073-1810-10bf-dcc8",
-                "type": "selectionEntryGroup"
-              }
-            ]
           }
         ],
         "infoLinks": [
@@ -45572,66 +45569,6 @@
                 "value": 1
               }
             ]
-          },
-          {
-            "name": "Phase Shifter (Awoken Vaults)",
-            "id": "dc91-60a2-42bd-078b",
-            "hidden": true,
-            "import": true,
-            "targetId": "fcb9-ed67-f04e-e53a",
-            "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "9cca-be81-2693-d785",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              },
-              {
-                "id": "704d-31b3-2d6f-0227",
-                "field": "selections",
-                "scope": "roster",
-                "shared": true,
-                "type": "max",
-                "value": 1,
-                "includeChildForces": true,
-                "includeChildSelections": true
-              }
-            ],
-            "costs": [
-              {
-                "name": "Point(s)",
-                "typeId": "9893-c379-920b-8982",
-                "value": 40
-              }
-            ],
-            "modifiers": [
-              {
-                "field": "name",
-                "type": "set",
-                "value": "Phase Shifter (Awoken Vaults)"
-              },
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": false,
-                "conditions": [
-                  {
-                    "childId": "bc24-05c8-e783-2274",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ],
-            "comment": "Aeonic Sequela: Awoken Vaults"
           }
         ],
         "entryLinks": [
@@ -45658,6 +45595,61 @@
                 "import": true,
                 "targetId": "5073-1810-10bf-dcc8",
                 "type": "selectionEntryGroup"
+              }
+            ]
+          },
+          {
+            "name": "Phase Shifter (Awoken Vaults)",
+            "id": "7706-da7c-6342-8690",
+            "hidden": true,
+            "import": true,
+            "targetId": "9125-3b14-63a8-63a5",
+            "type": "selectionEntry",
+            "costs": [
+              {
+                "name": "Point(s)",
+                "typeId": "9893-c379-920b-8982",
+                "value": 40
+              }
+            ],
+            "comment": "Aeonic Sequela: Awoken Vaults",
+            "constraints": [
+              {
+                "id": "32cb-924f-2e11-0008",
+                "field": "selections",
+                "scope": "parent",
+                "shared": false,
+                "type": "max",
+                "value": 1
+              },
+              {
+                "id": "8995-a9a2-3209-c4bf",
+                "field": "selections",
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1,
+                "includeChildForces": true,
+                "includeChildSelections": true
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "bc24-05c8-e783-2274",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -54308,9 +54300,7 @@
                     "value": 1
                   }
                 ]
-              }
-            ],
-            "selectionEntries": [
+              },
               {
                 "name": "Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)",
                 "id": "21f4-3406-285a-5505",
@@ -54323,7 +54313,7 @@
                     "id": "cd82-c3c9-869f-346e",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -56014,9 +56004,7 @@
                     "value": 1
                   }
                 ]
-              }
-            ],
-            "selectionEntries": [
+              },
               {
                 "name": "Flensing Scarabs",
                 "id": "601f-2c48-e90d-a6a2",
@@ -56029,7 +56017,7 @@
                     "id": "13ac-a4c5-951d-5d8f",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }

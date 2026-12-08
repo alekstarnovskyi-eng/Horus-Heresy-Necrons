@@ -666,7 +666,7 @@ def build_model(m, unit, useed, unit_model_ids, base_model):
     # Sequela-dependent per-model options
     is_command = any(s in ("Command",) for s in parse_type(m["type"])[1])
     if "Reanimant" in unit["traits"] and m["kind"] == "inf" and not is_command and parse_type(m["type"])[0] in ("Infantry", "Cavalry"):
-        entry["selectionEntries"].append(gated_seq_upgrade("Flensing Scarabs", 1, "Dark Harvest", mseed, collective=True, item=True))
+        entry["entryLinks"].append(gated_seq_upgrade("Flensing Scarabs", 1, "Dark Harvest", mseed, collective=True, item=True))
     if unit["name"] in ("Necron Overlord", "Necron Lord", "Necron Overlord on Catacomb Command Barge", "Necron Lord on Catacomb Command Barge"):
         lk = {"name": "Crypto-Arkana Wargear (Horrors of Old)", "id": hid(mseed + ":hoo"), "hidden": False, "import": True,
               "targetId": techno_any["id"], "type": "selectionEntryGroup"}
@@ -679,7 +679,7 @@ def build_model(m, unit, useed, unit_model_ids, base_model):
             for ln in o["lists"]:
                 reachable |= {i for i, _ in WARGEAR_LISTS[ln]}
     if is_command and reachable & {"Warscythe", "Voidscythe"} and m["kind"] == "inf":
-        entry["selectionEntries"].append(gated_seq_upgrade("Gauss Blaster", 3, "The Symbiosis", mseed, item=True,
+        entry["entryLinks"].append(gated_seq_upgrade("Gauss Blaster", 3, "The Symbiosis", mseed, item=True,
                                                            display="Gauss Blaster (The Symbiosis – Warscythe or Voidscythe only)"))
     if unit.get("nemesor_upgrade"):
         e = gated_seq_upgrade("Nemesor Trait", 15, "Royal Burial Site", mseed)
@@ -697,7 +697,7 @@ def gated_seq_upgrade(name, pts, sequela, seed, collective=False, item=False, di
     if item:
         target = add_item(name)
         e = {"name": display or name, "id": eid, "hidden": True, "import": True, "targetId": target, "type": "selectionEntry",
-             "constraints": [cons(hid(eid + "max"), "max", 1)], "costs": cost(pts)}
+             "constraints": [cons(hid(eid + "max"), "max", 1, shared=False)], "costs": cost(pts)}
     else:
         e = {"name": name, "id": eid, "hidden": True, "import": True, "type": "upgrade", "costs": cost(pts),
              "constraints": [cons(hid(eid + "max"), "max", 1)]}
@@ -776,14 +776,24 @@ def build_unit(u):
         e["infoLinks"] = [trait_link("Hyperspace Hunter", useed + "hh")]
         entry["selectionEntries"].append(e)
         if not any(r.startswith("Fear") for r in u["rules"]):
-            entry["selectionEntries"].append(gated_seq_upgrade("Charnel Displays", 10, "Mark of the Flayer", useed, item=True,
+            entry["entryLinks"].append(gated_seq_upgrade("Charnel Displays", 10, "Mark of the Flayer", useed, item=True,
                                                                display="Charnel Displays (whole unit)"))
     if destroyer and not command_role:
-        entry["selectionEntries"].append(gated_seq_upgrade("Plasmacyte", 10, "Cult of Annihilation", useed, item=True))
+        entry["entryLinks"].append(gated_seq_upgrade("Plasmacyte", 10, "Cult of Annihilation", useed, item=True))
     if u.get("awoken_phase_shifter"):
-        e = gated_seq_upgrade("Phase Shifter", 40, "Awoken Vaults", useed, item=True, display="Phase Shifter (Awoken Vaults)")
-        e["constraints"].append(cons(hid(useed + "avmax"), "max", 1, scope="roster", includeChildForces=True, includeChildSelections=True))
-        entry["selectionEntries"].append(e)
+        # one dedicated shared upgrade, so the "one per army" limit counts only this Sequela option
+        av_id = hid("item:phase-shifter-awoken-vaults")
+        if av_id not in {x["id"] for x in SHARED_ENTRIES}:
+            SHARED_ENTRIES.append({"name": "Phase Shifter (Awoken Vaults)", "id": av_id, "hidden": False, "import": True, "type": "upgrade",
+                                   "publicationId": PUB_ID, "page": 93,
+                                   "profiles": [wargear_profile("Phase Shifter", WARGEAR["Phase Shifter"], "awoken:")],
+                                   "infoLinks": [trait_link("Phasing", "awoken")]})
+        lk = {"name": "Phase Shifter (Awoken Vaults)", "id": hid(useed + ":avlink"), "hidden": True, "import": True, "targetId": av_id,
+              "type": "selectionEntry", "costs": cost(40), "comment": "Aeonic Sequela: Awoken Vaults",
+              "constraints": [cons(hid(useed + ":avmax"), "max", 1, shared=False),
+                              cons(hid(useed + ":avroster"), "max", 1, scope="roster", includeChildForces=True, includeChildSelections=True)],
+              "modifiers": [{"field": "hidden", "type": "set", "value": False, "conditions": [roster_has(SEQ_ID["Awoken Vaults"])]}]}
+        entry["entryLinks"].append(lk)
     if u.get("requires_sequela"):
         entry.setdefault("modifiers", []).append({"field": "error", "type": "add",
                                                   "value": f"{u['name']} requires the {u['requires_sequela']} Aeonic Sequela.",
