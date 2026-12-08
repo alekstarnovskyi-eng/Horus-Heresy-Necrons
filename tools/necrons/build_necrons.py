@@ -575,6 +575,15 @@ def wargear_stat_groups(vals, type_str, cid):
                        "modifiers": [{"field": cid["SAV"], "type": "set", "value": f"{sav - 1}+"}]})
     groups.append({"comment": "Arkanic Destroyer Frame: Movement 8", "type": "and", **has([hid("item:Arkanic Destroyer Frame")]),
                    "modifiers": [{"field": cid["M"], "type": "set", "value": 8}]})
+    t = str(vals.get("Type", ""))
+    cav = [{"field": cid["M"], "type": "set", "value": 12}]
+    if t.startswith("Infantry"):
+        cav.append({"arg": "Infantry", "field": cid["Type"], "type": "replace", "value": "Cavalry"})
+    cav += add_subtype("Antigrav") + [{"arg": ")", "field": cid["Type"], "type": "replace", "value": ", Heavy)"}]
+    groups.append({"comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12", "type": "and",
+                   **has([ARKANIC_VARIANT["Lokhust"]]), "modifiers": cav})
+    groups.append({"comment": "Arkanic Destroyer Frame (Phase, +15): M10", "type": "and",
+                   **has([ARKANIC_VARIANT["Phase"]]), "modifiers": [{"field": cid["M"], "type": "set", "value": 10}]})
     groups.append({"comment": "Canoptek Cloak: Movement 16, Antigrav", "type": "and", **has([hid("item:Canoptek Cloak")]),
                    "modifiers": [{"field": cid["M"], "type": "set", "value": 16}] + add_subtype("Antigrav")})
     if _num(vals.get("BS")) not in (None, 0):
@@ -662,6 +671,9 @@ def build_model(m, unit, useed, unit_model_ids, base_model):
              + [{"name": t, "id": hid("mtc:" + mseed + t), "primary": False, "targetId": trait_cat_id(t)} for t in m["traits"] if t in TRAIT_CATS],
              "profiles": [model_profile(dict(m, access=unit.get("access", "-")), mseed)],
              "entryLinks": [], "selectionEntryGroups": [], "selectionEntries": []}
+    seq_groups = sequela_stat_groups(m, unit, mseed)
+    if seq_groups and m["kind"] == "inf":
+        entry["profiles"][0].setdefault("modifierGroups", []).extend(seq_groups)
     for (pn, st, ty) in unit.get("alt_profiles", []):
         entry["profiles"].append(model_profile(m, mseed, pn, st, ty))
     info = [rule_link(r, mseed) for r in m["rules"]] + [x for x in (trait_link(t, mseed) for t in m["traits"]) if x]
@@ -789,6 +801,29 @@ def build_model(m, unit, useed, unit_model_ids, base_model):
     return entry
 
 
+def sequela_stat_groups(m, unit, mseed):
+    """Characteristic changes from Aeonic Sequelae (Royal Burial Site, Horrors of Old)."""
+    cid = PTYPES[PT_PROFILE]
+    out = []
+    traits = set(unit["traits"]) | set(m.get("traits", []))
+    rbs = roster_has(SEQ_ID["Royal Burial Site"])
+    # Royal Burial Site: +1 WS for Nemesor models. Anrakyr's profile already includes it.
+    if unit["name"] != "Anrakyr the Traveller":
+        if "Nemesor" in traits:
+            out.append({"comment": "Royal Burial Site: Nemesor +1 WS", "type": "and", "conditions": [rbs],
+                        "modifiers": [{"field": cid["WS"], "type": "increment", "value": 1}]})
+        elif unit.get("nemesor_upgrade"):
+            out.append({"comment": "Royal Burial Site: Nemesor upgrade +1 WS", "type": "and",
+                        "conditions": [rbs, {"childId": hid("seqopt:" + mseed + "Nemesor Trait"), "field": "selections",
+                                             "includeChildSelections": True, "scope": "unit", "shared": True, "type": "atLeast", "value": 1}],
+                        "modifiers": [{"field": cid["WS"], "type": "increment", "value": 1}]})
+    # Horrors of Old: Necron Warriors have a 3+ Armour Save
+    if unit["name"] == "Necron Warriors":
+        out.append({"comment": "Horrors of Old: 3+ Armour Save", "type": "and", "conditions": [roster_has(SEQ_ID["Horrors of Old"])],
+                    "modifiers": [{"field": cid["SAV"], "type": "set", "value": "3+"}]})
+    return out
+
+
 def gated_seq_upgrade(name, pts, sequela, seed, collective=False, item=False, display=None):
     eid = hid("seqopt:" + seed + name)
     if item:
@@ -806,6 +841,39 @@ def gated_seq_upgrade(name, pts, sequela, seed, collective=False, item=False, di
     e["comment"] = f"Aeonic Sequela: {sequela}"
     return e
 
+
+ARKANIC_VARIANT = {"Standard": hid("arkanic:standard"), "Lokhust": hid("arkanic:lokhust"), "Phase": hid("arkanic:phase")}
+
+
+def configure_arkanic_frame():
+    fid = add_item("Arkanic Destroyer Frame")
+    e = next(x for x in SHARED_ENTRIES if x["id"] == fid)
+    e["infoLinks"] = [rule_link("Bulky (3)", "arkanic"), rule_link("Hardwired for Destruction", "arkanic"),
+                      trait_link("Destroyer", "arkanic")]
+    e["categoryLinks"] = [{"name": "Destroyer", "id": hid("arkanic:destroyercat"), "primary": False, "targetId": trait_cat_id("Destroyer")}]
+
+    def variant(key, name, pts, info=()):
+        v = {"name": name, "id": ARKANIC_VARIANT[key], "hidden": False, "import": True, "type": "upgrade",
+             "constraints": [cons(hid("arkanic:" + key + ":max"), "max", 1)]}
+        if pts:
+            v["costs"] = cost(pts)
+        if info:
+            v["infoLinks"] = list(info)
+        return v
+    e["selectionEntryGroups"] = [{
+        "name": "Frame configuration", "id": hid("arkanic:group"), "hidden": False,
+        "defaultSelectionEntryId": ARKANIC_VARIANT["Standard"],
+        "constraints": [cons(hid("arkanic:group:min"), "min", 1), cons(hid("arkanic:group:max"), "max", 1)],
+        "selectionEntries": [
+            variant("Standard", "Standard frame: Movement 8", 0),
+            variant("Lokhust", "Lokhust frame: Cavalry (Antigrav, Heavy), Movement 12", 10),
+            variant("Phase", "Phase frame: Deep Strike, Phase Motion, Phasing, Movement 10", 15,
+                    [rule_link("Deep Strike", "arkanic:phase"), rule_link("Phase Motion", "arkanic:phase"), trait_link("Phasing", "arkanic:phase")]),
+        ]}]
+    e["selectionEntryGroups"][0]["selectionEntries"][0]["defaultAmount"] = 1
+
+
+configure_arkanic_frame()
 
 UNIT_ENTRY_ID = {}
 ROOT_LINKS = []

@@ -5,9 +5,9 @@
     "authorName": "IvRom201 / generated from Codex Xenologica – Necrons v1.5",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
-    "gameSystemRevision": 63,
+    "gameSystemRevision": 64,
     "library": false,
-    "revision": 7,
+    "revision": 8,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "publications": [
@@ -15537,6 +15537,190 @@
         ]
       },
       {
+        "name": "Arkanic Destroyer Frame",
+        "id": "d383-ee3d-f459-f735",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "publicationId": "776f-af6b-03b7-2524",
+        "profiles": [
+          {
+            "name": "Arkanic Destroyer Frame",
+            "id": "1352-9147-3ddd-3b8b",
+            "hidden": false,
+            "typeId": "5ec5-e0c3-1701-6f16",
+            "typeName": "Wargear",
+            "characteristics": [
+              {
+                "name": "Summary",
+                "$text": "",
+                "typeId": "8e7d-a0ae-fd85-983c"
+              },
+              {
+                "name": "Description",
+                "$text": "A model that has an Arkanic Destroyer Frame gains the Bulky (3) and Hardwired for Destruction Special Rules and the Destroyer Trait. When selecting an Arkanic Destroyer Frame during army creation, the controlling player may additionally select one of the following options to apply to the model by paying additional point cost on top of the points cost paid to select the Arkanic Destroyer Frame:\n• Free: The model's Movement Characteristic is changed to 8.\n• +10 points: The Model's Unit Type is changed to Cavalry. It gains the Antigrav and Heavy Sub-Types and its Movement Characteristic is changed to 12.\n• +15 points: The model gains the Deep Strike and Phase Motion Special Rules and the Phasing Trait. Its Movement Characteristic is changed to 10.",
+                "typeId": "9944-2f6d-d61b-03b5"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Bulky (3)",
+            "id": "61e9-e962-eec6-25e4",
+            "hidden": false,
+            "targetId": "50ad-a9a5-1f1d-9a25",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Bulky (3)"
+              }
+            ]
+          },
+          {
+            "name": "Hardwired for Destruction",
+            "id": "07e3-963d-9743-ec8f",
+            "hidden": false,
+            "targetId": "0855-2c5e-7a29-b307",
+            "type": "rule"
+          },
+          {
+            "name": "Destroyer",
+            "id": "ebc1-ba2b-5e79-c1cc",
+            "hidden": false,
+            "targetId": "d51f-40ce-b46e-ab80",
+            "type": "profile"
+          }
+        ],
+        "categoryLinks": [
+          {
+            "name": "Destroyer",
+            "id": "4097-5af5-d0c1-4298",
+            "primary": false,
+            "targetId": "432a-92a6-b3bb-edd9"
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Frame configuration",
+            "id": "9fbb-34b6-c2bc-f85b",
+            "hidden": false,
+            "defaultSelectionEntryId": "4280-942e-e333-9068",
+            "constraints": [
+              {
+                "id": "6d5c-d7a4-00e0-43d9",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "a1b0-aff9-4188-6e22",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Standard frame: Movement 8",
+                "id": "4280-942e-e333-9068",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "2345-fcae-9e83-36f5",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "defaultAmount": 1
+              },
+              {
+                "name": "Lokhust frame: Cavalry (Antigrav, Heavy), Movement 12",
+                "id": "4a28-cb74-6922-d4c7",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "6748-f1fe-5e65-46cd",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 10
+                  }
+                ]
+              },
+              {
+                "name": "Phase frame: Deep Strike, Phase Motion, Phasing, Movement 10",
+                "id": "4c45-4959-b038-b224",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "e40a-0ca1-014d-72f4",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 15
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Deep Strike",
+                    "id": "9a19-5577-d633-77d9",
+                    "hidden": false,
+                    "targetId": "0553-d06b-52b9-34db",
+                    "type": "rule"
+                  },
+                  {
+                    "name": "Phase Motion",
+                    "id": "9fca-07c5-540d-0c06",
+                    "hidden": false,
+                    "targetId": "51f8-ff44-e098-1e27",
+                    "type": "rule"
+                  },
+                  {
+                    "name": "Phasing",
+                    "id": "a656-acf6-3cea-d01d",
+                    "hidden": false,
+                    "targetId": "7b46-daf7-92ad-8b4f",
+                    "type": "profile"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
         "name": "Voidscythe",
         "id": "1089-22fb-a191-830b",
         "hidden": false,
@@ -16218,6 +16402,68 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -16263,6 +16509,29 @@
                       {
                         "field": "0cd5-b269-e3bc-028b",
                         "type": "decrement",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Royal Burial Site: Nemesor +1 WS",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "7d7f-72bb-5136-7354",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
                         "value": 1
                       }
                     ]
@@ -17137,6 +17406,56 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -17176,6 +17495,29 @@
                       {
                         "field": "0cd5-b269-e3bc-028b",
                         "type": "decrement",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Royal Burial Site: Nemesor +1 WS",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "7d7f-72bb-5136-7354",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
                         "value": 1
                       }
                     ]
@@ -18184,6 +18526,68 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -18229,6 +18633,38 @@
                       {
                         "field": "0cd5-b269-e3bc-028b",
                         "type": "decrement",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Royal Burial Site: Nemesor upgrade +1 WS",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "7d7f-72bb-5136-7354",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "af47-0d6f-f6a9-5798",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
                         "value": 1
                       }
                     ]
@@ -19149,6 +19585,56 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -19188,6 +19674,38 @@
                       {
                         "field": "0cd5-b269-e3bc-028b",
                         "type": "decrement",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Royal Burial Site: Nemesor upgrade +1 WS",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "7d7f-72bb-5136-7354",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a964-1532-a472-7908",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
                         "value": 1
                       }
                     ]
@@ -20223,6 +20741,56 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -21290,6 +21858,68 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -22687,6 +23317,68 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -23607,6 +24299,62 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -25844,35 +26592,6 @@
         ]
       },
       {
-        "name": "Arkanic Destroyer Frame",
-        "id": "d383-ee3d-f459-f735",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "publicationId": "776f-af6b-03b7-2524",
-        "profiles": [
-          {
-            "name": "Arkanic Destroyer Frame",
-            "id": "1352-9147-3ddd-3b8b",
-            "hidden": false,
-            "typeId": "5ec5-e0c3-1701-6f16",
-            "typeName": "Wargear",
-            "characteristics": [
-              {
-                "name": "Summary",
-                "$text": "",
-                "typeId": "8e7d-a0ae-fd85-983c"
-              },
-              {
-                "name": "Description",
-                "$text": "A model that has an Arkanic Destroyer Frame gains the Bulky (3) and Hardwired for Destruction Special Rules and the Destroyer Trait. When selecting an Arkanic Destroyer Frame during army creation, the controlling player may additionally select one of the following options to apply to the model by paying additional point cost on top of the points cost paid to select the Arkanic Destroyer Frame:\n• Free: The model's Movement Characteristic is changed to 8.\n• +10 points: The Model's Unit Type is changed to Cavalry. It gains the Antigrav and Heavy Sub-Types and its Movement Characteristic is changed to 12.\n• +15 points: The model gains the Deep Strike and Phase Motion Special Rules and the Phasing Trait. Its Movement Characteristic is changed to 10.",
-                "typeId": "9944-2f6d-d61b-03b5"
-              }
-            ]
-          }
-        ]
-      },
-      {
         "name": "Cryptek",
         "id": "1399-3037-a782-5f7d",
         "hidden": false,
@@ -26225,6 +26944,68 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -27699,6 +28480,56 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -28176,6 +29007,56 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -28577,6 +29458,56 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -29147,6 +30078,68 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Infantry (Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -29798,6 +30791,68 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -30234,6 +31289,68 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -30999,6 +32116,68 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Infantry (Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -31633,6 +32812,68 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -32522,6 +33763,68 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Infantry (Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -33182,6 +34485,62 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -33896,6 +35255,68 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Infantry (Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -34479,6 +35900,68 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -35124,6 +36607,68 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Infantry (Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -36054,6 +37599,62 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Automata",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Automata (Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -36863,6 +38464,68 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Infantry (Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -36909,6 +38572,29 @@
                         "field": "0cd5-b269-e3bc-028b",
                         "type": "decrement",
                         "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Horrors of Old: 3+ Armour Save",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4ed1-4b72-0f0f-677d",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "03bd-4ecb-351d-143b",
+                        "type": "set",
+                        "value": "3+"
                       }
                     ]
                   }
@@ -37584,6 +39270,68 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Infantry (Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -38371,6 +40119,62 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Automata",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Automata (Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -39232,6 +41036,56 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -39932,6 +41786,62 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -40567,6 +42477,56 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -41692,6 +43652,56 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -42835,6 +44845,56 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -44089,6 +46149,62 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Walker",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Walker (Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -45183,6 +47299,62 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -47273,6 +49445,68 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -47987,6 +50221,68 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -48781,6 +51077,62 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Automata",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Automata (Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -49390,6 +51742,62 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -50089,6 +52497,62 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Automata",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Automata (Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -50919,6 +53383,56 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -51809,6 +54323,68 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -52773,6 +55349,56 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -58151,6 +60777,62 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "C'Tan",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "C'Tan (Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -58799,6 +61481,62 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "C'Tan",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "C'Tan (Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -59373,6 +62111,62 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "C'Tan",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "C'Tan (Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -60072,6 +62866,62 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "C'Tan",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "C'Tan (Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -60681,6 +63531,62 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "C'Tan",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "C'Tan (Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -61215,6 +64121,62 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "C'Tan",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "C'Tan (Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -63052,6 +66014,68 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -63691,6 +66715,68 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -63936,6 +67022,68 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -64537,6 +67685,68 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -65219,6 +68429,68 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -65264,6 +68536,29 @@
                       {
                         "field": "0cd5-b269-e3bc-028b",
                         "type": "decrement",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Royal Burial Site: Nemesor +1 WS",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "7d7f-72bb-5136-7354",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
                         "value": 1
                       }
                     ]
@@ -65923,6 +69218,68 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -66506,6 +69863,68 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -66551,6 +69970,29 @@
                       {
                         "field": "0cd5-b269-e3bc-028b",
                         "type": "decrement",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Royal Burial Site: Nemesor +1 WS",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "7d7f-72bb-5136-7354",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
                         "value": 1
                       }
                     ]
@@ -67122,6 +70564,68 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -67838,6 +71342,68 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -67883,6 +71449,29 @@
                       {
                         "field": "0cd5-b269-e3bc-028b",
                         "type": "decrement",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Royal Burial Site: Nemesor +1 WS",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "7d7f-72bb-5136-7354",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
                         "value": 1
                       }
                     ]
@@ -68414,6 +72003,68 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -69101,6 +72752,68 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": "Infantry",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Cavalry"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -69854,6 +73567,62 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -70556,6 +74325,62 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Antigrav)"
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
@@ -71587,6 +75412,56 @@
                     ]
                   },
                   {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
+                      }
+                    ]
+                  },
+                  {
                     "comment": "Canoptek Cloak: Movement 16, Antigrav",
                     "type": "and",
                     "conditions": [
@@ -72076,6 +75951,56 @@
                         "field": "a106-a779-d272-5e93",
                         "type": "set",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Lokhust, +10): Cavalry, Antigrav, Heavy, M12",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4a28-cb74-6922-d4c7",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 12
+                      },
+                      {
+                        "arg": ")",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": ", Heavy)"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Arkanic Destroyer Frame (Phase, +15): M10",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4c45-4959-b038-b224",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "a106-a779-d272-5e93",
+                        "type": "set",
+                        "value": 10
                       }
                     ]
                   },
