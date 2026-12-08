@@ -540,8 +540,9 @@ def _save(v):
 
 
 def wargear_stat_groups(vals, type_str, cid):
-    """Characteristic changes from wargear carried by this model (scope 'model') or bought for the whole unit."""
-    def has(item_ids, scope="model"):
+    """Characteristic changes from wargear. Scope is the unit (as in the other catalogues), so in multi-model
+    units the change shows on every model of that profile once any of them carries the item."""
+    def has(item_ids, scope="unit"):  # New Recruit ignores scope "model" here; "unit" is what the other catalogues use
         conds = [{"childId": i, "field": "selections", "includeChildSelections": True, "scope": scope, "shared": True,
                   "type": "atLeast", "value": 1} for i in item_ids]
         return {"conditions": conds} if len(conds) == 1 else {"conditionGroups": [{"type": "or", "conditions": conds}]}
