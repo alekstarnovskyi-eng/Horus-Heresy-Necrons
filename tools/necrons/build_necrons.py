@@ -1154,6 +1154,25 @@ def slot(force, cat_name, mx):
                              "type": "max", "value": mx}]}
 
 
+def _logistical_benefits():
+    cp = next(x for x in GS["sharedSelectionEntryGroups"] if x["id"] == COMMON_PRIME)
+    lb = next(e for e in cp["selectionEntries"] if e["name"] == "Logistical Benefit")
+    return {e["name"]: e["id"] for e in lb["selectionEntryGroups"][0]["selectionEntries"]}
+
+
+LOGISTICAL_BENEFIT = _logistical_benefits()
+DYNASTIC_ADVISORS = hid("prime:Dynastic Advisors")
+
+
+def add_dynastic_advisors(command_link):
+    mods = command_link.setdefault("modifiers", [])
+    if any(m.get("comment") == "Necron Dynastic Advisors" for m in mods):
+        return
+    mods.append({"comment": "Necron Dynastic Advisors", "field": command_link["constraints"][0]["id"], "type": "increment", "value": 2,
+                 "conditions": [{"childId": DYNASTIC_ADVISORS, "field": "selections", "includeChildSelections": True, "scope": "force",
+                                 "shared": True, "type": "atLeast", "value": 1}]})
+
+
 def make_force(name, kind, slots, description, requirement, sort_index):
     fname = f"{kind} - {name} (Necrons)"
     fixed, prime, flex, flex_prime = {}, {}, 0, 0
@@ -1176,6 +1195,20 @@ def make_force(name, kind, slots, description, requirement, sort_index):
         if role in PRIME_OF:
             pmx = prime.get(role, 0) + (flex_prime if role in FLEX_ROLES else 0)
             links.append(slot(fname, PRIME_OF[role], pmx))
+    # Logistical Benefit (Common Prime Benefit): +1 slot of the chosen role, as in the core detachments
+    have = {l["name"]: l for l in links}
+    for lb_name, lb_id in LOGISTICAL_BENEFIT.items():
+        role = lb_name.replace("LB - ", "")
+        if role not in have:
+            have[role] = slot(fname, role, 0)
+            links.append(have[role])
+        have[role].setdefault("modifiers", []).append({
+            "field": have[role]["constraints"][0]["id"], "type": "increment", "value": 1,
+            "conditions": [{"childId": lb_id, "field": "selections", "includeChildSelections": True, "scope": "force",
+                            "shared": True, "type": "equalTo", "value": 1}]})
+    # Dynastic Advisors (Necron Prime Advantage): +2 Command slots in a detachment with a Command Prime slot
+    if "Command" in have and prime.get("Command"):
+        add_dynastic_advisors(have["Command"])
     vis = {"comment": "Necrons only", "field": "hidden", "type": "set", "value": False, "conditionGroups": [faction_pair()]}
     if requirement:
         rk, rv = requirement
@@ -1243,6 +1276,8 @@ def patch_gst():
     children = crusade.setdefault("forceEntries", [])
     children[:] = [f for f in children if not f.get("name", "").endswith("(Necrons)")]
     vis = patch_visibility(gs)
+    primary = next(f for f in children if f["name"] == "Crusade Primary Detachment")
+    add_dynastic_advisors(next(c for c in primary["categoryLinks"] if c["name"] == "Command"))
     force_ids = {}
     for i, (name, kind, slots, desc, req, restr) in enumerate(DETACHMENTS):
         f = make_force(name, kind, slots, desc, req, 120 + i)
