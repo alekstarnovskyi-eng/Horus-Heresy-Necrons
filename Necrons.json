@@ -5,9 +5,9 @@
     "authorName": "IvRom201 / generated from Codex Xenologica – Necrons v1.5",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
-    "gameSystemRevision": 65,
+    "gameSystemRevision": 66,
     "library": false,
-    "revision": 9,
+    "revision": 10,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "publications": [
@@ -18703,16 +18703,6 @@
                     "type": "and",
                     "conditions": [
                       {
-                        "childId": "7d7f-72bb-5136-7354",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
                         "childId": "af47-0d6f-f6a9-5798",
                         "field": "selections",
                         "includeChildSelections": true,
@@ -19770,16 +19760,6 @@
                     "comment": "Royal Burial Site: Nemesor upgrade +1 WS",
                     "type": "and",
                     "conditions": [
-                      {
-                        "childId": "7d7f-72bb-5136-7354",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      },
                       {
                         "childId": "a964-1532-a472-7908",
                         "field": "selections",

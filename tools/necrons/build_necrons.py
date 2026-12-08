@@ -813,9 +813,10 @@ def sequela_stat_groups(m, unit, mseed):
             out.append({"comment": "Royal Burial Site: Nemesor +1 WS", "type": "and", "conditions": [rbs],
                         "modifiers": [{"field": cid["WS"], "type": "increment", "value": 1}]})
         elif unit.get("nemesor_upgrade"):
+            # the Nemesor upgrade is only offered with Royal Burial Site, so owning it is enough
             out.append({"comment": "Royal Burial Site: Nemesor upgrade +1 WS", "type": "and",
-                        "conditions": [rbs, {"childId": hid("seqopt:" + mseed + "Nemesor Trait"), "field": "selections",
-                                             "includeChildSelections": True, "scope": "unit", "shared": True, "type": "atLeast", "value": 1}],
+                        "conditions": [{"childId": hid("seqopt:" + mseed + "Nemesor Trait"), "field": "selections",
+                                        "includeChildSelections": True, "scope": "unit", "shared": True, "type": "atLeast", "value": 1}],
                         "modifiers": [{"field": cid["WS"], "type": "increment", "value": 1}]})
     # Horrors of Old: Necron Warriors have a 3+ Armour Save
     if unit["name"] == "Necron Warriors":
