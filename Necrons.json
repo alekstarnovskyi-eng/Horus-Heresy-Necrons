@@ -5,9 +5,9 @@
     "authorName": "IvRom201 / generated from Codex Xenologica – Necrons v1.5",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
-    "gameSystemRevision": 57,
+    "gameSystemRevision": 58,
     "library": false,
-    "revision": 1,
+    "revision": 2,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "publications": [
@@ -16112,7 +16112,7 @@
                         "id": "2e94-22df-bc00-2d0e",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -16131,7 +16131,7 @@
                         "id": "ed98-3cb0-0885-b783",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -16156,7 +16156,7 @@
                         "id": "5700-df1a-3c9c-c67b",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -16174,7 +16174,7 @@
                         "id": "c356-1082-2917-4e58",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -16199,7 +16199,7 @@
                         "id": "1e21-02a1-8f13-a2f4",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -16224,7 +16224,7 @@
                         "id": "dd9e-aa58-4c5d-af77",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -16275,7 +16275,7 @@
                         "id": "bad8-5178-e5f4-1847",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -16300,7 +16300,7 @@
                         "id": "d0d0-6d2f-9394-afb2",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -16325,7 +16325,7 @@
                         "id": "ea53-d844-73c0-4e8e",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -16791,7 +16791,7 @@
                         "id": "cc7a-09ea-1fcc-5b5f",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -16810,7 +16810,7 @@
                         "id": "4ca1-0190-94dd-5cae",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -16835,7 +16835,7 @@
                         "id": "05ac-2371-f9a2-f462",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -16853,7 +16853,7 @@
                         "id": "1bf2-dc53-2c78-c72a",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -16878,7 +16878,7 @@
                         "id": "7c62-90c5-967f-51f2",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -16903,7 +16903,7 @@
                         "id": "bc58-b143-1954-b057",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -16954,7 +16954,7 @@
                         "id": "4900-a4a5-b370-0ded",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -16979,7 +16979,7 @@
                         "id": "21b5-ee7b-a920-139d",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -17004,7 +17004,7 @@
                         "id": "641c-25a9-0e1b-f6d7",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -17055,7 +17055,7 @@
                         "id": "d071-0c66-8118-2f54",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -17074,7 +17074,7 @@
                         "id": "2c95-2e13-ee5d-366c",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -17092,7 +17092,7 @@
                         "id": "5a18-6cd8-7916-4ca0",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -17631,7 +17631,7 @@
                         "id": "4e9f-881e-ab2d-4957",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -17650,7 +17650,7 @@
                         "id": "bc58-c837-0673-0a04",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -17668,7 +17668,7 @@
                         "id": "91d5-c7a4-923f-d6f6",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -17693,7 +17693,7 @@
                         "id": "5b68-d3df-cc78-c877",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -17718,7 +17718,7 @@
                         "id": "d9f9-a427-ba14-4349",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -17769,7 +17769,7 @@
                         "id": "0ea7-b38e-4c0d-3218",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -17794,7 +17794,7 @@
                         "id": "7d6b-c41d-e559-fb85",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -17819,7 +17819,7 @@
                         "id": "ff65-0855-e0c7-123b",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -18354,7 +18354,7 @@
                         "id": "0b51-7b61-cbeb-e21f",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -18373,7 +18373,7 @@
                         "id": "f72a-0702-916e-281a",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -18391,7 +18391,7 @@
                         "id": "6f51-a9c6-5490-c81e",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -18416,7 +18416,7 @@
                         "id": "c48d-5da9-b0aa-fcb9",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -18441,7 +18441,7 @@
                         "id": "b923-0f29-09bd-1275",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -18492,7 +18492,7 @@
                         "id": "a493-9eb2-242e-ab00",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -18517,7 +18517,7 @@
                         "id": "2bdb-063d-e6d9-0ccb",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -18542,7 +18542,7 @@
                         "id": "ef72-321b-a133-9f7a",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -18593,7 +18593,7 @@
                         "id": "fe60-f7d4-7b38-ae85",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -18612,7 +18612,7 @@
                         "id": "e53c-dde1-372e-bc4f",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -18630,7 +18630,7 @@
                         "id": "3333-ac7e-1636-4a57",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -19148,7 +19148,7 @@
                         "id": "9131-2b0c-0a1a-f449",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -19167,7 +19167,7 @@
                         "id": "636b-f524-550a-f441",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -19185,7 +19185,7 @@
                         "id": "7971-54a6-1322-43ba",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -19210,7 +19210,7 @@
                         "id": "d769-2eaf-ee3a-8fb0",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -19235,7 +19235,7 @@
                         "id": "79ea-bfe0-7910-7305",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -19286,7 +19286,7 @@
                         "id": "af03-ed2a-bd7b-02a9",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -19311,7 +19311,7 @@
                         "id": "ec8e-b312-0e27-6e08",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -19336,7 +19336,7 @@
                         "id": "0eab-cef8-4849-34ec",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -19961,7 +19961,7 @@
                         "id": "f5b7-4a6f-b672-9842",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -19980,7 +19980,7 @@
                         "id": "3b9a-6861-7627-f030",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -20005,7 +20005,7 @@
                         "id": "747d-978b-1c24-ab5f",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -20056,7 +20056,7 @@
                         "id": "0c54-78dc-735f-4c58",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -20075,7 +20075,7 @@
                         "id": "65c7-e075-2aa8-02d1",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -20100,7 +20100,7 @@
                         "id": "a99d-873d-c32b-e1f7",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -20125,7 +20125,7 @@
                         "id": "247a-09b5-40dd-4f92",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -20150,7 +20150,7 @@
                         "id": "8422-d465-75ab-e872",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -20175,7 +20175,7 @@
                         "id": "607a-26e2-36c5-3f41",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -20200,7 +20200,7 @@
                         "id": "0a62-8665-a654-f1b3",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -20225,7 +20225,7 @@
                         "id": "9703-18c6-6e50-fce6",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -20310,7 +20310,7 @@
                         "id": "e67b-dc67-8498-7544",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -20329,7 +20329,7 @@
                         "id": "0a2a-a4c8-4c21-a949",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -20347,7 +20347,7 @@
                         "id": "a5bf-e8af-69e3-9035",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -20379,7 +20379,7 @@
                         "id": "b316-96b1-d59c-b629",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -20404,7 +20404,7 @@
                         "id": "3428-096a-47b7-1828",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -20429,7 +20429,7 @@
                         "id": "af48-f174-6168-5ecf",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21141,7 +21141,7 @@
                         "id": "de70-a910-4ee4-4f8b",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21160,7 +21160,7 @@
                         "id": "2467-8dfa-f36e-1b60",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21178,7 +21178,7 @@
                         "id": "af50-6b75-3a7c-3a8e",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21203,7 +21203,7 @@
                         "id": "d6c5-1630-8cbd-0eb5",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21221,7 +21221,7 @@
                         "id": "e84a-63c9-9ecc-5ba7",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21239,7 +21239,7 @@
                         "id": "8e09-b6c9-0c79-202d",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21264,7 +21264,7 @@
                         "id": "a2e0-ff14-e359-d7e8",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21282,7 +21282,7 @@
                         "id": "49a8-b415-fe5f-6b0c",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21314,7 +21314,7 @@
                         "id": "717f-9ae9-2263-8713",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21339,7 +21339,7 @@
                         "id": "18f0-f436-6836-2ece",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21364,7 +21364,7 @@
                         "id": "140a-859a-5610-bd01",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21406,7 +21406,7 @@
                         "id": "da7d-081a-bf93-1d8b",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21431,7 +21431,7 @@
                         "id": "bca9-0094-10f8-b92a",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21473,7 +21473,7 @@
                         "id": "48f5-eaf0-b2ba-9f20",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21825,7 +21825,7 @@
                         "id": "80d1-bb22-2f09-32f5",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21844,7 +21844,7 @@
                         "id": "eaf4-0fa5-a8a4-09f8",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21862,7 +21862,7 @@
                         "id": "1f5d-e7ba-1f81-935a",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21887,7 +21887,7 @@
                         "id": "8839-72af-22c0-b340",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21905,7 +21905,7 @@
                         "id": "6abf-c985-8b15-3f84",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21923,7 +21923,7 @@
                         "id": "c839-952e-1381-d965",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21948,7 +21948,7 @@
                         "id": "fefa-65be-e02c-1a7f",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21966,7 +21966,7 @@
                         "id": "8a64-4c94-1f9b-4c7a",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -21998,7 +21998,7 @@
                         "id": "9460-58b8-3a7f-7631",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -22023,7 +22023,7 @@
                         "id": "3df8-719c-aa5c-9ba4",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -22048,7 +22048,7 @@
                         "id": "a781-1e7e-0c63-b586",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -22090,7 +22090,7 @@
                         "id": "ae3d-35a6-49b9-e45d",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -22115,7 +22115,7 @@
                         "id": "f55a-4484-01ef-114e",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -22157,7 +22157,7 @@
                         "id": "65f1-3539-5f32-003b",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -24181,7 +24181,7 @@
                         "id": "1935-6d66-1311-7143",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -24200,7 +24200,7 @@
                         "id": "6a46-995c-9f54-27f9",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -24243,7 +24243,7 @@
                         "id": "bda4-b17d-ceec-80e5",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -24286,7 +24286,7 @@
                         "id": "7a04-a492-151d-1d4b",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -24329,7 +24329,7 @@
                         "id": "966f-2548-4dc1-e1b4",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -24372,7 +24372,7 @@
                         "id": "6b31-e64f-496a-49c8",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -24415,7 +24415,7 @@
                         "id": "8b11-c41d-01f8-bea1",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -24458,7 +24458,7 @@
                         "id": "668d-0c80-dbd9-a2c4",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -24501,7 +24501,7 @@
                         "id": "da01-922d-02bb-d574",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -24544,7 +24544,7 @@
                         "id": "29bf-97cb-5840-7099",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -24587,7 +24587,7 @@
                         "id": "9541-5943-d557-2d48",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -24630,7 +24630,7 @@
                         "id": "131c-745d-0308-6bf6",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -24673,7 +24673,7 @@
                         "id": "539c-7a3f-8785-32af",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -24723,7 +24723,7 @@
                         "id": "0b4a-d2c5-d455-553c",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -24748,7 +24748,7 @@
                         "id": "82bb-df87-15ab-51cc",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -24773,7 +24773,7 @@
                         "id": "fb06-58d0-a109-ca86",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -24798,7 +24798,7 @@
                         "id": "3b6d-fe07-fb22-989a",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -24823,7 +24823,7 @@
                         "id": "a8d8-1524-9b78-43f8",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -25418,7 +25418,7 @@
                         "id": "fbc9-575e-961d-1437",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -25437,7 +25437,7 @@
                         "id": "6fc6-c29c-903f-f38c",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -25662,7 +25662,7 @@
                     "id": "f570-6e34-0ef6-afdd",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -25670,7 +25670,7 @@
                     "id": "531b-c76c-b26a-d81f",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -25858,7 +25858,7 @@
                     "id": "f189-b53b-427c-0eeb",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -25866,7 +25866,7 @@
                     "id": "f6cb-c9ea-fe22-34e0",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -26224,7 +26224,7 @@
                     "id": "57c6-8cd1-3882-f75b",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -26232,7 +26232,7 @@
                     "id": "d70b-491e-b1a4-13b2",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -26276,7 +26276,7 @@
                         "id": "213f-f07d-4dd0-6132",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -26295,7 +26295,7 @@
                         "id": "cc50-246a-1a75-e675",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -26313,7 +26313,7 @@
                         "id": "ffc6-6366-27cf-0098",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -26345,7 +26345,7 @@
                         "id": "55b5-1043-3d22-0c86",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -26625,7 +26625,7 @@
                     "id": "816f-3034-33cd-de3e",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -26633,7 +26633,7 @@
                     "id": "dacf-473a-ad51-e7b5",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -26857,7 +26857,7 @@
                     "id": "e074-3a17-aaf3-2b83",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -26865,7 +26865,7 @@
                     "id": "96ee-bdb2-3d58-064c",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -26909,7 +26909,7 @@
                         "id": "a238-59da-eee9-b136",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -26928,7 +26928,7 @@
                         "id": "753a-84b5-f70b-ee03",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -26946,7 +26946,7 @@
                         "id": "85e1-7704-54d4-cd13",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -26978,7 +26978,7 @@
                         "id": "2f59-01e9-270c-8f73",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -27383,7 +27383,7 @@
                     "id": "7800-b4d1-43ce-824f",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -27391,7 +27391,7 @@
                     "id": "1c44-e2da-b7a9-b0ae",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -27837,7 +27837,7 @@
                         "id": "50a3-f34d-4239-beb3",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -27856,7 +27856,7 @@
                         "id": "b7b0-db77-df54-a14e",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -27874,7 +27874,7 @@
                         "id": "5f92-fd27-02d0-01bf",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -27892,7 +27892,7 @@
                         "id": "4fa1-e799-46a2-d89a",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -27936,7 +27936,7 @@
                         "id": "47ab-0dc1-2526-0e44",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -27955,7 +27955,7 @@
                         "id": "1830-f740-4a19-9777",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -28512,7 +28512,7 @@
                         "id": "8f13-5cdc-57e7-064d",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -28532,7 +28532,7 @@
                         "id": "b526-af72-8feb-9f7d",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -28942,7 +28942,7 @@
                     "id": "5bc6-e297-06c2-ea36",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -28950,7 +28950,7 @@
                     "id": "144b-4c87-806a-c2f0",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -29028,7 +29028,7 @@
                         "id": "ebb3-7d0c-3e00-0ad0",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -29048,7 +29048,7 @@
                         "id": "9e3c-01fa-f8c7-dae7",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -29455,7 +29455,7 @@
                     "id": "b41f-cb82-0520-9cce",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -29463,7 +29463,7 @@
                     "id": "15b1-a5ad-0126-2f2c",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -29481,7 +29481,7 @@
                     "id": "aeb3-06ab-c4c9-5a21",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -29489,7 +29489,7 @@
                     "id": "46be-17e5-1f03-50ba",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -29810,7 +29810,7 @@
                     "id": "1022-38db-35c7-6945",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -29818,7 +29818,7 @@
                     "id": "5c57-336b-fd8f-d0dc",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -30271,7 +30271,7 @@
                         "id": "fcd3-1272-fb20-a31b",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -30290,7 +30290,7 @@
                         "id": "2dca-8e13-6443-215f",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       },
@@ -30980,7 +30980,7 @@
                     "id": "a8e3-43a7-fe6a-0e82",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 2
                   },
@@ -30988,7 +30988,7 @@
                     "id": "853c-16e7-c695-5261",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 2
                   }
@@ -31006,7 +31006,7 @@
                     "id": "c69b-2ef5-8f0d-be6a",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -31014,7 +31014,7 @@
                     "id": "0f62-4def-7666-452a",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -31032,7 +31032,7 @@
                     "id": "5ede-cf4f-e36a-eb32",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -31040,7 +31040,7 @@
                     "id": "f540-4c3d-da95-ab7a",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -31058,7 +31058,7 @@
                     "id": "b332-208e-990f-81fb",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -31066,7 +31066,7 @@
                     "id": "7684-f6e5-4f09-8b7f",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -31581,7 +31581,7 @@
                         "id": "efc1-d0f0-a324-d074",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -31601,7 +31601,7 @@
                         "id": "df22-7ec8-065f-8cc5",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -31627,7 +31627,7 @@
                         "id": "652c-5ae2-239c-5f43",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -32096,7 +32096,7 @@
                         "id": "1297-bd66-6465-9058",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -32116,7 +32116,7 @@
                         "id": "7cf9-db87-129b-9ad5",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -32142,7 +32142,7 @@
                         "id": "d3fd-7ab7-4094-f9ab",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -32175,7 +32175,7 @@
                         "id": "b8ec-9e88-94b2-07e1",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -32666,7 +32666,7 @@
                     "id": "d027-20fa-99ce-c2dc",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -32674,7 +32674,7 @@
                     "id": "3be7-5e56-c46f-9a8b",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -33335,7 +33335,7 @@
                         "id": "9b73-0bad-8b7f-dda6",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -33360,7 +33360,7 @@
                         "id": "e1f2-c015-aacb-77b5",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -33385,7 +33385,7 @@
                         "id": "cf81-ed59-e8ca-3690",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -33436,7 +33436,7 @@
                         "id": "d8d2-6d8a-a3fe-e7d8",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -33455,7 +33455,7 @@
                         "id": "2855-4dcb-a03c-a0c7",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -33873,7 +33873,7 @@
                         "id": "0ef2-4cf4-6e6c-60fa",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -33892,7 +33892,7 @@
                         "id": "0e83-b6e9-55f3-13e5",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -34284,7 +34284,7 @@
                     "id": "fca8-6e17-b0f8-e93f",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -34292,7 +34292,7 @@
                     "id": "4f0d-8226-39df-6391",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -34336,7 +34336,7 @@
                         "id": "c1a5-5623-3888-c621",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -34355,7 +34355,7 @@
                         "id": "100c-4080-bde9-cae2",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -34373,7 +34373,7 @@
                         "id": "0e5a-8371-6a4e-c47d",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -34398,7 +34398,7 @@
                         "id": "ac62-15bc-e699-341b",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       },
@@ -35213,7 +35213,7 @@
                     "id": "e6bf-b9dd-3bf7-076e",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -35221,7 +35221,7 @@
                     "id": "ab42-ccd9-8543-6928",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -35265,7 +35265,7 @@
                         "id": "9bf0-9269-8509-f1ed",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -35284,7 +35284,7 @@
                         "id": "f8cd-82c3-4932-9645",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -35302,7 +35302,7 @@
                         "id": "60a0-ea43-ba18-1ab7",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -35334,7 +35334,7 @@
                         "id": "3dea-75b6-474f-469f",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -36145,7 +36145,7 @@
                         "id": "610b-749c-5e26-7812",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -36164,7 +36164,7 @@
                         "id": "5d3a-edfd-6864-8212",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -36189,7 +36189,7 @@
                         "id": "47ad-aed9-c312-727b",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -36240,7 +36240,7 @@
                         "id": "cb45-9dcb-b7fa-fce4",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -36259,7 +36259,7 @@
                         "id": "524f-e263-bc35-6db9",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -36277,7 +36277,7 @@
                         "id": "f554-fa90-b176-c558",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -37194,7 +37194,7 @@
                     "id": "8ae4-047c-da2f-8982",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -37202,7 +37202,7 @@
                     "id": "7f6e-6a80-4476-fd04",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -37220,7 +37220,7 @@
                     "id": "6ffa-a492-3a4b-34c6",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -37228,7 +37228,7 @@
                     "id": "0457-beed-7d6a-a327",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -37272,7 +37272,7 @@
                         "id": "0bb9-06b2-8717-b9f2",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -37291,7 +37291,7 @@
                         "id": "94ce-9d41-d189-0f8b",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -37309,7 +37309,7 @@
                         "id": "6bf9-0d08-5715-35ac",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -37334,7 +37334,7 @@
                         "id": "92cb-1d16-9e60-6e5e",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -37359,7 +37359,7 @@
                         "id": "98c0-65e6-620e-dd9c",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -38105,7 +38105,7 @@
                     "id": "3b71-f11b-0324-006a",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -38113,7 +38113,7 @@
                     "id": "8445-048f-c958-df15",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -38131,7 +38131,7 @@
                     "id": "e4c9-6569-3da8-2101",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -38139,7 +38139,7 @@
                     "id": "d72f-a3d6-0215-0b2f",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -38183,7 +38183,7 @@
                         "id": "9fae-88bb-a482-61ec",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -38202,7 +38202,7 @@
                         "id": "d27d-69ac-4c18-3db6",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -38713,7 +38713,7 @@
                         "id": "fdbd-f1d3-83a4-9bf1",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -38732,7 +38732,7 @@
                         "id": "7cbe-6e6c-78d2-d834",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -38757,7 +38757,7 @@
                         "id": "0b64-c770-1f43-882e",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -39113,7 +39113,7 @@
                     "id": "9770-4bd9-68e2-7d44",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -39121,7 +39121,7 @@
                     "id": "bb8f-3f10-6559-99f3",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -39146,7 +39146,7 @@
                     "id": "9009-f175-ac11-76bd",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -39154,7 +39154,7 @@
                     "id": "e46d-117f-086c-c22e",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -39186,7 +39186,7 @@
                         "id": "b49d-b396-0e7f-df3b",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -39211,7 +39211,7 @@
                         "id": "a891-506e-87ba-efa8",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -39574,7 +39574,7 @@
                     "id": "491f-74f8-9b76-b7d6",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -39582,7 +39582,7 @@
                     "id": "63c4-e3ee-2271-5bb2",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -39600,7 +39600,7 @@
                     "id": "0635-5621-369c-67c0",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -39608,7 +39608,7 @@
                     "id": "945d-7629-288d-6fc6",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -39652,7 +39652,7 @@
                         "id": "c6e6-3599-2ca6-3c76",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -39671,7 +39671,7 @@
                         "id": "15f0-80ea-41b7-3f8c",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -39703,7 +39703,7 @@
                         "id": "9d08-1a45-bf26-e0e1",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -39728,7 +39728,7 @@
                         "id": "2936-91a9-20c3-d109",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -39986,7 +39986,7 @@
                     "id": "d70b-9f04-f7fa-2b6e",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -39994,7 +39994,7 @@
                     "id": "4cf9-5578-00dd-6b4f",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -40012,7 +40012,7 @@
                     "id": "2026-fdcf-4a6b-0e02",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -40020,7 +40020,7 @@
                     "id": "a0ce-da4e-a2d4-74ca",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -40045,7 +40045,7 @@
                         "id": "8dfd-d5db-59fc-f808",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -40496,7 +40496,7 @@
                     "id": "dae7-fb1c-0227-bfe2",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 6
                   },
@@ -40504,7 +40504,7 @@
                     "id": "6e07-7707-4aaf-e83f",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 6
                   }
@@ -40522,7 +40522,7 @@
                     "id": "df51-0eaf-bfac-dd46",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -40530,7 +40530,7 @@
                     "id": "ee09-1228-278d-ba7d",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -40548,7 +40548,7 @@
                     "id": "8042-2a4b-f300-4403",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -40556,7 +40556,7 @@
                     "id": "d78e-7c82-4f5a-209d",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -41073,7 +41073,7 @@
                     "id": "8b3a-2910-71ec-e054",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -41081,7 +41081,7 @@
                     "id": "aa46-d47a-4654-25a0",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -41543,7 +41543,7 @@
                     "id": "d4b9-f124-8b80-1b13",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -41551,7 +41551,7 @@
                     "id": "0302-2162-b8c6-b2b3",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -41569,7 +41569,7 @@
                     "id": "7222-d14d-4ef5-0855",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -41577,7 +41577,7 @@
                     "id": "ff2d-0c59-5839-be58",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -41602,7 +41602,7 @@
                         "id": "0258-cbd3-72eb-a5c1",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -41627,7 +41627,7 @@
                         "id": "1db7-9447-db81-d6d1",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -41669,7 +41669,7 @@
                         "id": "2bfa-af6d-3d07-ba85",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -42049,7 +42049,7 @@
                     "id": "35af-5c4c-f919-3039",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -42057,7 +42057,7 @@
                     "id": "8ce2-804f-1089-1d69",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -42075,7 +42075,7 @@
                     "id": "b3cc-78e4-2bfa-a1ce",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -42083,7 +42083,7 @@
                     "id": "0a37-6d2a-e7ad-3e58",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -42101,7 +42101,7 @@
                     "id": "865b-3706-6029-1957",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -42109,7 +42109,7 @@
                     "id": "4f3f-cdb6-d759-d283",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -42127,7 +42127,7 @@
                     "id": "6492-5c3b-f1a3-5c9f",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -42135,7 +42135,7 @@
                     "id": "1c0c-0b00-b8d3-9902",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -42671,7 +42671,7 @@
                         "id": "27c1-e44f-94d0-c265",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -42690,7 +42690,7 @@
                         "id": "08e3-1edd-5fa1-4a7d",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -42708,7 +42708,7 @@
                         "id": "1900-1f76-2c92-8ba7",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -42740,7 +42740,7 @@
                         "id": "e7ec-3b0c-ae1f-07ed",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -42967,7 +42967,7 @@
                 "id": "ec14-a94a-bf84-1021",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -42999,7 +42999,7 @@
                 "id": "3458-1df3-de3a-fc62",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -43333,7 +43333,7 @@
                     "id": "956d-cf26-876f-2268",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -43341,7 +43341,7 @@
                     "id": "419e-4fd3-100a-6f10",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -43359,7 +43359,7 @@
                     "id": "db74-c27a-3303-cc3e",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -43367,7 +43367,7 @@
                     "id": "b940-1ce7-94cd-d3e5",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -43392,7 +43392,7 @@
                         "id": "97d5-64f6-6d2b-cc1b",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -43424,7 +43424,7 @@
                         "id": "ef74-930e-8e6a-e46e",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       },
@@ -44106,7 +44106,7 @@
                     "id": "e17e-acf7-e52f-f07b",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -44114,7 +44114,7 @@
                     "id": "eef3-8bcc-d673-559f",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -44132,7 +44132,7 @@
                     "id": "d955-c460-986c-6768",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -44140,7 +44140,7 @@
                     "id": "c491-9dad-e304-23ed",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -44382,7 +44382,7 @@
                     "id": "45ae-f244-5a7c-1fd7",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -44390,7 +44390,7 @@
                     "id": "44cf-cdc8-d912-6a28",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -44415,7 +44415,7 @@
                     "id": "9db6-50ef-21c0-b48c",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -44423,7 +44423,7 @@
                     "id": "e8cf-a86c-9e21-a8e4",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -44467,7 +44467,7 @@
                         "id": "6d91-5e15-584b-7c17",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -44486,7 +44486,7 @@
                         "id": "68b3-bbb4-a03e-377b",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -44518,7 +44518,7 @@
                         "id": "67b4-4857-9505-672e",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -44543,7 +44543,7 @@
                         "id": "bf2e-b065-cd82-3f8c",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -44879,7 +44879,7 @@
                     "id": "c47d-eaa9-1e3e-28c4",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -44887,7 +44887,7 @@
                     "id": "6e08-90c6-9c36-39dc",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -44912,7 +44912,7 @@
                     "id": "94d5-5975-d305-3ad7",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -44920,7 +44920,7 @@
                     "id": "2464-ba9b-ff3c-98ff",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -44938,7 +44938,7 @@
                     "id": "52bb-f3fa-77a7-2b8e",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -44946,7 +44946,7 @@
                     "id": "aea7-ea61-1f20-f273",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -44990,7 +44990,7 @@
                         "id": "5d03-59a9-cc06-3677",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -45009,7 +45009,7 @@
                         "id": "1b0d-bc7c-5351-f7e3",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -45041,7 +45041,7 @@
                         "id": "e876-d16a-0505-f546",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -45407,7 +45407,7 @@
                     "id": "af2f-540c-4f11-05bf",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -45415,7 +45415,7 @@
                     "id": "6cb5-74e9-cea2-e418",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -45440,7 +45440,7 @@
                     "id": "f9fa-1854-fde7-eb8b",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -45448,7 +45448,7 @@
                     "id": "4bd6-be4c-c86d-3e85",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -45473,7 +45473,7 @@
                     "id": "48cd-b0c8-486e-d35b",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -45481,7 +45481,7 @@
                     "id": "a3b3-b0fe-a0be-0890",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -45513,7 +45513,7 @@
                         "id": "c0eb-882c-d5c4-45dc",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -45538,7 +45538,7 @@
                         "id": "ca9e-705b-26a3-8955",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -46120,7 +46120,7 @@
                     "id": "3027-1325-f048-729b",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -46128,7 +46128,7 @@
                     "id": "5358-0e96-825c-7e7f",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -46153,7 +46153,7 @@
                     "id": "9dc3-1887-741f-bb0b",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -46161,7 +46161,7 @@
                     "id": "4503-d65e-0a9b-196c",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -46205,7 +46205,7 @@
                         "id": "80d4-212c-ca2a-a8cd",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 2
                       }
@@ -46224,7 +46224,7 @@
                         "id": "1ac1-b872-2a43-58b5",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 2
                       }
@@ -46249,7 +46249,7 @@
                         "id": "5ed1-ae13-78a3-bf28",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 2
                       }
@@ -46267,7 +46267,7 @@
                         "id": "b9a1-32cc-634d-1852",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 2
                       }
@@ -46299,7 +46299,7 @@
                         "id": "52ee-b785-24dd-c03f",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -46324,7 +46324,7 @@
                         "id": "51af-0918-6949-3ef2",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -46898,7 +46898,7 @@
                     "id": "e9a5-1090-9e59-2ff9",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -46906,7 +46906,7 @@
                     "id": "1fc4-1ad8-ba93-e031",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -46931,7 +46931,7 @@
                     "id": "b824-8b3a-6d4f-d1e3",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -46939,7 +46939,7 @@
                     "id": "3580-92b2-f6d6-300e",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -46990,7 +46990,7 @@
                         "id": "6d8b-27a0-c314-04fd",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 4
                       }
@@ -47009,7 +47009,7 @@
                         "id": "1007-1106-2beb-dca3",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 4
                       }
@@ -47415,7 +47415,7 @@
                     "id": "f040-dc17-576e-80d7",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -47423,7 +47423,7 @@
                     "id": "8463-5465-c4ff-0e05",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -47448,7 +47448,7 @@
                     "id": "f58a-7bd0-162c-7ca0",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -47456,7 +47456,7 @@
                     "id": "c036-6b17-3db7-086a",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -47481,7 +47481,7 @@
                     "id": "a9bf-5eb9-d988-e8c5",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -47489,7 +47489,7 @@
                     "id": "1a26-c8fb-a077-7137",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -47533,7 +47533,7 @@
                         "id": "f6fe-d631-bc4b-27c8",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 4
                       }
@@ -47552,7 +47552,7 @@
                         "id": "4b1d-582f-4cad-db50",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 4
                       }
@@ -47844,7 +47844,7 @@
                     "id": "4ad9-0a42-e1cf-7f5f",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 4
                   },
@@ -47852,7 +47852,7 @@
                     "id": "6976-677e-52a8-8f7b",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 4
                   }
@@ -48572,7 +48572,7 @@
                     "id": "ad4a-b2c4-c198-ceb3",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 2
                   },
@@ -48580,7 +48580,7 @@
                     "id": "d9f1-2e09-12af-4915",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 2
                   }
@@ -48605,7 +48605,7 @@
                     "id": "4fb3-d9aa-fe3a-3b6c",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -48613,7 +48613,7 @@
                     "id": "e1ec-5435-3d38-e4b7",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -48657,7 +48657,7 @@
                         "id": "ebde-2fe8-f701-f6b6",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 2
                       }
@@ -48676,7 +48676,7 @@
                         "id": "1f86-a168-82b6-04a7",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 2
                       }
@@ -49040,7 +49040,7 @@
                     "id": "35e0-6245-06dc-4bcc",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -49048,7 +49048,7 @@
                     "id": "c8f0-500d-0470-a650",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -49073,7 +49073,7 @@
                     "id": "7d8c-5055-6fc7-7eae",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -49081,7 +49081,7 @@
                     "id": "832a-6108-16f1-55ff",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -49380,7 +49380,7 @@
                     "id": "c13b-e58b-9ab9-754e",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -49388,7 +49388,7 @@
                     "id": "c24c-3ed5-f0b2-4f0a",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -49895,7 +49895,7 @@
                     "id": "db6b-e9a1-9f9f-b61d",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -49903,7 +49903,7 @@
                     "id": "3f20-7804-df29-eb8b",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -49921,7 +49921,7 @@
                     "id": "f350-838f-0e3b-01d3",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -49929,7 +49929,7 @@
                     "id": "5770-83a3-d8ba-8e4b",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -50362,7 +50362,7 @@
                     "id": "fc5b-c66a-502d-a31c",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -50370,7 +50370,7 @@
                     "id": "5498-8a48-809f-0886",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -50388,7 +50388,7 @@
                     "id": "c774-c7a4-1d3b-574d",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -50396,7 +50396,7 @@
                     "id": "6089-8e54-b8b5-e7fa",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -50924,7 +50924,7 @@
                     "id": "3339-d448-d740-08c6",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -50932,7 +50932,7 @@
                     "id": "e9e9-e014-f283-07f0",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -50950,7 +50950,7 @@
                     "id": "938d-4ae8-a4fe-3c77",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -50958,7 +50958,7 @@
                     "id": "5035-4262-2116-b65b",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -51400,7 +51400,7 @@
                     "id": "2e82-fef8-23a4-7296",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -51408,7 +51408,7 @@
                     "id": "2e3e-0e1f-282c-0128",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -51426,7 +51426,7 @@
                     "id": "b511-b71d-f3cc-72e5",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -51434,7 +51434,7 @@
                     "id": "f698-57d6-089e-159e",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -51805,7 +51805,7 @@
                     "id": "4289-8ce8-0751-f120",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -51813,7 +51813,7 @@
                     "id": "ec44-8600-bab5-02ff",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -52095,7 +52095,7 @@
                     "id": "664c-20db-7439-aab6",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 4
                   },
@@ -52103,7 +52103,7 @@
                     "id": "2af6-7eca-96d8-1e67",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 4
                   }
@@ -52128,7 +52128,7 @@
                     "id": "94b0-8a6f-04a5-3973",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -52136,7 +52136,7 @@
                     "id": "21eb-2113-2647-7baf",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -52416,7 +52416,7 @@
                     "id": "9787-de7b-c78b-d06b",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -52424,7 +52424,7 @@
                     "id": "a6bc-8d81-7882-d241",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -52475,7 +52475,7 @@
                         "id": "8945-c392-0307-c53c",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -52494,7 +52494,7 @@
                         "id": "6431-afce-aa72-b0cc",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -52703,7 +52703,7 @@
                     "id": "1f89-64d9-f81d-7a55",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -52711,7 +52711,7 @@
                     "id": "7389-9122-8c39-6944",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -52928,7 +52928,7 @@
                         "id": "fe70-2432-8be0-3c2a",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -52947,7 +52947,7 @@
                         "id": "98ae-2e11-a8eb-8338",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -53396,7 +53396,7 @@
                     "id": "667d-dfc4-32c6-db4a",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -53404,7 +53404,7 @@
                     "id": "513e-3998-a368-1e3b",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -53422,7 +53422,7 @@
                     "id": "24e5-1da7-bb0d-3f82",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -53430,7 +53430,7 @@
                     "id": "cc38-5f1d-eb5a-97f1",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -53910,7 +53910,7 @@
                     "id": "4bbc-f67c-ee49-5a48",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -53918,7 +53918,7 @@
                     "id": "782d-5d02-f412-f741",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -53936,7 +53936,7 @@
                     "id": "033b-be1c-65ba-fbac",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -53944,7 +53944,7 @@
                     "id": "31ff-c100-14ab-b9f4",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -54269,7 +54269,7 @@
                     "id": "c609-119c-6f3d-35c2",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -54277,7 +54277,7 @@
                     "id": "c6ad-416e-96f1-a643",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -54295,7 +54295,7 @@
                     "id": "c294-1e2b-ca12-113c",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -54303,7 +54303,7 @@
                     "id": "76f4-24a9-e275-5872",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -54707,7 +54707,7 @@
                     "id": "6a7a-306d-448e-dc5b",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -54715,7 +54715,7 @@
                     "id": "82af-4626-c448-dc57",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -55174,7 +55174,7 @@
                     "id": "cf4a-ad2e-a8ba-0882",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -55182,7 +55182,7 @@
                     "id": "d7a7-aaf0-f285-d219",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -55200,7 +55200,7 @@
                     "id": "21c4-1a70-56d7-f47a",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -55208,7 +55208,7 @@
                     "id": "383a-e00f-b9cf-c24c",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -55226,7 +55226,7 @@
                     "id": "9258-f10d-538d-bf47",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -55234,7 +55234,7 @@
                     "id": "ef5e-1edd-4c08-08d3",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -55565,7 +55565,7 @@
                     "id": "df60-1991-d061-4a3f",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -55573,7 +55573,7 @@
                     "id": "9447-6495-b643-92f1",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -55591,7 +55591,7 @@
                     "id": "9b6b-6ccd-2d88-2573",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -55599,7 +55599,7 @@
                     "id": "b299-caae-24bb-cb14",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -55975,7 +55975,7 @@
                     "id": "4404-d2f4-b28c-a7c7",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -55983,7 +55983,7 @@
                     "id": "6b25-575e-91d2-e6a9",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -56001,7 +56001,7 @@
                     "id": "09c3-b458-e04d-5112",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -56009,7 +56009,7 @@
                     "id": "dfcf-48b4-801c-9615",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -56447,7 +56447,7 @@
                     "id": "d365-5ee9-f230-2c21",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -56455,7 +56455,7 @@
                     "id": "be7a-3f53-97da-dbc8",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -56473,7 +56473,7 @@
                     "id": "b53a-bf03-6996-bc27",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -56481,7 +56481,7 @@
                     "id": "d334-2401-4222-4a12",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -56499,7 +56499,7 @@
                     "id": "a026-e43f-3894-0491",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -56507,7 +56507,7 @@
                     "id": "0646-bdde-15c9-c5ca",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -56840,7 +56840,7 @@
                     "id": "d982-9985-e167-34bb",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -56848,7 +56848,7 @@
                     "id": "9b61-cbef-1ceb-017b",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -56866,7 +56866,7 @@
                     "id": "20f9-1d51-a4d1-2250",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -56874,7 +56874,7 @@
                     "id": "c8af-5252-c725-5398",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -56892,7 +56892,7 @@
                     "id": "bdda-2d9e-7a79-8909",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -56900,7 +56900,7 @@
                     "id": "9ea1-4b7f-c254-1217",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -57268,7 +57268,7 @@
                     "id": "69e7-d649-a274-85a1",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -57276,7 +57276,7 @@
                     "id": "b0c3-9537-f693-38a6",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -57294,7 +57294,7 @@
                     "id": "9e0a-cb42-cbfa-7c6b",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -57302,7 +57302,7 @@
                     "id": "582c-54fb-5eac-2dfc",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -57320,7 +57320,7 @@
                     "id": "f285-771b-ffd5-9e6d",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -57328,7 +57328,7 @@
                     "id": "697a-ca47-c22d-e85a",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -57874,7 +57874,7 @@
                     "id": "0a56-8d0e-d468-2679",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -57882,7 +57882,7 @@
                     "id": "6e59-1c66-22be-39a4",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -57900,7 +57900,7 @@
                     "id": "c0c1-0e77-feff-0da0",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -57908,7 +57908,7 @@
                     "id": "0912-d71d-b2e8-f3e7",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -57926,7 +57926,7 @@
                     "id": "659d-b5d7-efb1-79bf",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -57934,7 +57934,7 @@
                     "id": "87db-bc53-39e9-2735",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -57952,7 +57952,7 @@
                     "id": "78c5-6c42-1c9c-9d79",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -57960,7 +57960,7 @@
                     "id": "1933-37c0-d992-2ecc",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -57978,7 +57978,7 @@
                     "id": "69bf-a616-52b4-5590",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -57986,7 +57986,7 @@
                     "id": "e042-b43d-9cae-b88d",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -58437,7 +58437,7 @@
                     "id": "d454-3b22-4c54-1960",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -58445,7 +58445,7 @@
                     "id": "69b3-f6c8-ddae-d31e",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -58463,7 +58463,7 @@
                     "id": "368c-b1dd-a27d-d3aa",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -58471,7 +58471,7 @@
                     "id": "61c7-b270-2c5b-552c",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -58489,7 +58489,7 @@
                     "id": "5265-4b30-1339-b2c1",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -58497,7 +58497,7 @@
                     "id": "fe96-bf57-d946-00fb",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -58541,7 +58541,7 @@
                         "id": "a1fa-d250-28e7-315a",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -58560,7 +58560,7 @@
                         "id": "2075-388f-8189-7885",
                         "field": "selections",
                         "scope": "parent",
-                        "shared": true,
+                        "shared": false,
                         "type": "max",
                         "value": 1
                       }
@@ -59299,7 +59299,7 @@
                     "id": "68ea-1ae2-edb4-bd3d",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -59307,7 +59307,7 @@
                     "id": "97ec-2479-609c-2e0d",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -59325,7 +59325,7 @@
                     "id": "af8e-5652-7cd4-4d99",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -59333,7 +59333,7 @@
                     "id": "89d4-7b5b-7b6c-d60e",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -59351,7 +59351,7 @@
                     "id": "c6e3-c992-be4e-4aeb",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -59359,7 +59359,7 @@
                     "id": "2f8d-a14f-e200-e42f",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -59377,7 +59377,7 @@
                     "id": "0633-a47a-e50f-8be1",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -59385,7 +59385,7 @@
                     "id": "5b59-3911-36fa-c812",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -59610,7 +59610,7 @@
                     "id": "bccd-30d0-daf8-b529",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "min",
                     "value": 1
                   },
@@ -59618,7 +59618,7 @@
                     "id": "57d9-9132-e4cc-8241",
                     "field": "selections",
                     "scope": "parent",
-                    "shared": true,
+                    "shared": false,
                     "type": "max",
                     "value": 1
                   }
@@ -59739,7 +59739,7 @@
                 "id": "b754-a7d1-ab82-218f",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -59757,7 +59757,7 @@
                 "id": "d0be-012a-901e-d40d",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -59782,7 +59782,7 @@
                 "id": "072c-e829-347e-bf2d",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -59800,7 +59800,7 @@
                 "id": "0559-b080-b155-7d3b",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -59832,7 +59832,7 @@
                 "id": "6417-5572-a95a-94f1",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -59857,7 +59857,7 @@
                 "id": "91cc-3c3f-53f8-7552",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -59882,7 +59882,7 @@
                 "id": "1c6b-4821-0283-faaf",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -59900,7 +59900,7 @@
                 "id": "55b8-5980-a749-0c5b",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -59925,7 +59925,7 @@
                 "id": "7317-2a0b-d973-9049",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -59950,7 +59950,7 @@
                 "id": "2256-3469-2055-bb34",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -59975,7 +59975,7 @@
                 "id": "6934-42a3-85d5-583f",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -60000,7 +60000,7 @@
                 "id": "80cc-7239-8d3f-a4ee",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -60032,7 +60032,7 @@
                 "id": "1df3-7c4c-a0af-548b",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -60050,7 +60050,7 @@
                 "id": "39df-c9ea-c87e-4d71",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -60068,7 +60068,7 @@
                 "id": "4f19-36ad-9bcd-d2d8",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -60395,7 +60395,7 @@
                 "id": "2c86-000b-d1e1-c0a5",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -60438,7 +60438,7 @@
                 "id": "9a72-1f83-5a8f-fdd6",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -60481,7 +60481,7 @@
                 "id": "4d67-30dc-356e-e688",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -60524,7 +60524,7 @@
                 "id": "24a0-4677-674a-6aee",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -60567,7 +60567,7 @@
                 "id": "aeb8-21a3-973f-6c17",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -60610,7 +60610,7 @@
                 "id": "b2f5-bcc0-25d3-a806",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -60653,7 +60653,7 @@
                 "id": "fec3-b145-8244-0ee6",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -60696,7 +60696,7 @@
                 "id": "f8ed-5936-226b-d958",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -60739,7 +60739,7 @@
                 "id": "7e8d-5586-2c77-4511",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -60782,7 +60782,7 @@
                 "id": "74e1-04bf-8a75-388f",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -60825,7 +60825,7 @@
                 "id": "390d-0c21-c5af-683a",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -60868,7 +60868,7 @@
                 "id": "499d-9980-f1ee-33dc",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -60911,7 +60911,7 @@
                 "id": "a618-4034-63c5-6adb",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -60954,7 +60954,7 @@
                 "id": "3170-19a6-d39d-a906",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -60997,7 +60997,7 @@
                 "id": "c934-7e18-b141-6190",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61040,7 +61040,7 @@
                 "id": "c071-0689-0cfd-dad8",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61083,7 +61083,7 @@
                 "id": "5708-b52a-4ee0-4de2",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61126,7 +61126,7 @@
                 "id": "0c61-2baa-cd52-5f96",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61186,7 +61186,7 @@
                 "id": "04ed-2580-0c90-d32f",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61211,7 +61211,7 @@
                 "id": "cb44-e313-7f35-38b7",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61236,7 +61236,7 @@
                 "id": "e88f-0050-304a-1516",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61261,7 +61261,7 @@
                 "id": "53eb-5bd6-a392-c4c3",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61286,7 +61286,7 @@
                 "id": "04bb-95e4-ddaf-65fd",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61311,7 +61311,7 @@
                 "id": "6209-d404-f575-67af",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61336,7 +61336,7 @@
                 "id": "acd8-2044-3d8a-6790",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61361,7 +61361,7 @@
                 "id": "93cb-30a4-a8a7-b550",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61386,7 +61386,7 @@
                 "id": "d588-e4bb-06f6-77fe",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61411,7 +61411,7 @@
                 "id": "e9ba-e42b-71e7-491c",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61436,7 +61436,7 @@
                 "id": "4fb0-0599-33f5-df24",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61461,7 +61461,7 @@
                 "id": "be3b-4cd5-fef3-4e48",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61486,7 +61486,7 @@
                 "id": "54eb-1c25-764b-6910",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61511,7 +61511,7 @@
                 "id": "93b0-2cb8-ff87-3544",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61536,7 +61536,7 @@
                 "id": "7980-6d42-e04c-64ec",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61561,7 +61561,7 @@
                 "id": "cabc-9b22-a37d-3c6e",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61586,7 +61586,7 @@
                 "id": "5a0f-c386-1a11-0a99",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }
@@ -61611,7 +61611,7 @@
                 "id": "b531-9ce6-f2dd-bb81",
                 "field": "selections",
                 "scope": "parent",
-                "shared": true,
+                "shared": false,
                 "type": "max",
                 "value": 1
               }

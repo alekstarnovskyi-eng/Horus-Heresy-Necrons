@@ -109,7 +109,7 @@ def cost(v):
 
 def cons(cid, kind, value, scope="parent", **kw):
     c = {"id": cid, "field": "selections", "scope": scope, "shared": True, "type": kind, "value": value}
-    c.update(kw)
+    c.update(kw)  # may override "shared"
     return c
 
 
@@ -293,10 +293,11 @@ def item_link(name, seed, n_min=None, n_max=None, cost_v=None, display=None, **e
     link = {"name": display or name, "id": hid("il:" + seed + ":" + (display or name)), "hidden": False, "import": True,
             "targetId": iid, "type": "selectionEntry"}
     cs = []
+    # shared=False: count only this link, so two mounts of the same weapon on one model don't collide
     if n_min is not None:
-        cs.append(cons(hid("il:" + seed + ":" + (display or name) + ":min"), "min", n_min))
+        cs.append(cons(hid("il:" + seed + ":" + (display or name) + ":min"), "min", n_min, shared=False))
     if n_max is not None:
-        cs.append(cons(hid("il:" + seed + ":" + (display or name) + ":max"), "max", n_max))
+        cs.append(cons(hid("il:" + seed + ":" + (display or name) + ":max"), "max", n_max, shared=False))
     if cs:
         link["constraints"] = cs
     if cost_v:
