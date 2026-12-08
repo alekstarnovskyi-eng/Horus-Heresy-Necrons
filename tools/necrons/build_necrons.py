@@ -530,6 +530,55 @@ def prime_stat_groups(vals, type_str):
     if base in ("Infantry", "Cavalry"):
         groups.append({"comment": "Engrammatic Soldiers", "type": "and",
                        "conditions": in_unit(hid("prime:Engrammatic Soldiers")), "modifiers": [inc("CL", 2)]})
+    groups += wargear_stat_groups(vals, type_str, cid)
+    return groups
+
+
+def _save(v):
+    m = re.match(r"^(\d)\+$", str(v))
+    return int(m.group(1)) if m else None
+
+
+def wargear_stat_groups(vals, type_str, cid):
+    """Characteristic changes from wargear carried by this model (scope 'model') or bought for the whole unit."""
+    def has(item_ids, scope="model"):
+        conds = [{"childId": i, "field": "selections", "includeChildSelections": True, "scope": scope, "shared": True,
+                  "type": "atLeast", "value": 1} for i in item_ids]
+        return {"conditions": conds} if len(conds) == 1 else {"conditionGroups": [{"type": "or", "conditions": conds}]}
+
+    def add_subtype(sub):
+        t = str(vals.get("Type", ""))
+        if sub in t:
+            return []
+        if ")" in t:
+            return [{"arg": ")", "field": cid["Type"], "type": "replace", "value": f", {sub})"}]
+        return [{"arg": t, "field": cid["Type"], "type": "replace", "value": f"{t} ({sub})"}]
+
+    groups = []
+    inv = _save(vals.get("INV"))
+    # 4+ invulnerable save items
+    inv4 = [hid("item:Phase Shifter"), hid("item:phase-shifter-awoken-vaults"), hid("item:Timesplinter Mantle")]
+    if inv is None or inv > 4:
+        groups.append({"comment": "Phase Shifter / Timesplinter Mantle: 4+ invulnerable save", "type": "and",
+                       **has(inv4), "modifiers": [{"field": cid["INV"], "type": "set", "value": "4+"}]})
+    ds = []
+    if inv is None or inv > 4:
+        ds.append({"field": cid["INV"], "type": "set", "value": "4+"})
+    ds += add_subtype("Heavy")
+    if ds:
+        groups.append({"comment": "Dispersion Shield: 4+ invulnerable save, Heavy", "type": "and",
+                       **has([hid("item:Dispersion Shield"), hid("item:Hyperphase Sword & Dispersion Shield")]), "modifiers": ds})
+    sav = _save(vals.get("SAV"))
+    if sav and sav > 3:
+        groups.append({"comment": "Shield Vanes: Armour Save +1 step (max 3+)", "type": "and", **has([hid("item:Shield Vanes")]),
+                       "modifiers": [{"field": cid["SAV"], "type": "set", "value": f"{sav - 1}+"}]})
+    groups.append({"comment": "Arkanic Destroyer Frame: Movement 8", "type": "and", **has([hid("item:Arkanic Destroyer Frame")]),
+                   "modifiers": [{"field": cid["M"], "type": "set", "value": 8}]})
+    groups.append({"comment": "Canoptek Cloak: Movement 16, Antigrav", "type": "and", **has([hid("item:Canoptek Cloak")]),
+                   "modifiers": [{"field": cid["M"], "type": "set", "value": 16}] + add_subtype("Antigrav")})
+    if _num(vals.get("BS")) not in (None, 0):
+        groups.append({"comment": "Charnel Displays: -1 BS", "type": "and", **has([hid("item:Charnel Displays")], scope="unit"),
+                       "modifiers": [{"field": cid["BS"], "type": "decrement", "value": 1}]})
     return groups
 
 
