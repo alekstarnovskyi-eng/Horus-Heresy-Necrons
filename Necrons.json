@@ -5,9 +5,9 @@
     "authorName": "IvRom201 / generated from Codex Xenologica – Necrons v1.5",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
-    "gameSystemRevision": 59,
+    "gameSystemRevision": 60,
     "library": false,
-    "revision": 3,
+    "revision": 4,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "publications": [
@@ -16025,6 +16025,89 @@
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -16701,6 +16784,89 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -17513,6 +17679,89 @@
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -18235,6 +18484,89 @@
                     "name": "INV",
                     "$text": "5+",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -19084,6 +19416,89 @@
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -19914,6 +20329,89 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -21066,6 +21564,89 @@
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -21747,6 +22328,89 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -24113,6 +24777,84 @@
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -25368,6 +26110,40 @@
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "02ad-ebe6-86e7-9fd6",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -25636,6 +26412,40 @@
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "02ad-ebe6-86e7-9fd6",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -25831,6 +26641,40 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "02ad-ebe6-86e7-9fd6",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -26197,6 +27041,57 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -26597,6 +27492,95 @@
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Master Sergeant",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "2c90-1d52-7075-59d3",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "02ad-ebe6-86e7-9fd6",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "arg": "Sergeant",
+                        "field": "50fc-9241-d4a2-045b",
+                        "type": "replace",
+                        "value": "Sergeant, Champion"
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -26826,6 +27810,57 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -27351,6 +28386,62 @@
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "02ad-ebe6-86e7-9fd6",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -27778,6 +28869,57 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -28454,6 +29596,57 @@
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -28907,6 +30100,57 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -29419,6 +30663,52 @@
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -29773,6 +31063,57 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -30208,6 +31549,57 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -30942,6 +32334,40 @@
                     "$text": "5+",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "02ad-ebe6-86e7-9fd6",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -31519,6 +32945,57 @@
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -32033,6 +33510,57 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -32627,6 +34155,40 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "02ad-ebe6-86e7-9fd6",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -33292,6 +34854,40 @@
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "02ad-ebe6-86e7-9fd6",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -33811,6 +35407,40 @@
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "02ad-ebe6-86e7-9fd6",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -34245,6 +35875,57 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -35172,6 +36853,57 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -36117,6 +37849,57 @@
                     "name": "INV",
                     "$text": "5+",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -37186,6 +38969,35 @@
                     "$text": "5+",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -38096,6 +39908,40 @@
                     "name": "INV",
                     "$text": "5+",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "02ad-ebe6-86e7-9fd6",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -39973,6 +41819,57 @@
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -40480,6 +42377,57 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -41056,6 +43004,40 @@
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "02ad-ebe6-86e7-9fd6",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -41525,6 +43507,40 @@
                     "name": "INV",
                     "$text": "4+",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "02ad-ebe6-86e7-9fd6",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -42031,6 +44047,40 @@
                     "name": "INV",
                     "$text": "5+",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "02ad-ebe6-86e7-9fd6",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -42629,6 +44679,57 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -43315,6 +45416,57 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -44086,6 +46238,40 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "02ad-ebe6-86e7-9fd6",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -49871,6 +52057,30 @@
                     "$text": "4+",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -50900,6 +53110,30 @@
                     "$text": "4+",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -51376,6 +53610,30 @@
                     "$text": "4+",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -51780,6 +54038,30 @@
                     "name": "INV",
                     "$text": "4+",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -53372,6 +55654,89 @@
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -53802,6 +56167,84 @@
                     "$text": "4+",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
+                  }
                 ]
               },
               {
@@ -53885,6 +56328,62 @@
                     "name": "INV",
                     "$text": "4+",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -54244,6 +56743,89 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -54680,6 +57262,89 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -55148,6 +57813,84 @@
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -55538,6 +58281,89 @@
                     "name": "INV",
                     "$text": "4+",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -55948,6 +58774,57 @@
                     "name": "INV",
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -56419,6 +59296,89 @@
                     "$text": "-",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -56811,6 +59771,84 @@
                     "name": "INV",
                     "$text": "4+",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -57239,6 +60277,84 @@
                     "name": "INV",
                     "$text": "5+",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Engrammatic Soldiers",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "e87b-2452-0bcb-47f9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9cd1-0e7c-2cd6-5f2f",
+                        "type": "increment",
+                        "value": 2
+                      }
+                    ]
                   }
                 ]
               }
@@ -57846,6 +60962,40 @@
                     "$text": "4+",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -58408,6 +61558,40 @@
                     "name": "INV",
                     "$text": "4+",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -59271,6 +62455,62 @@
                     "$text": "4+",
                     "typeId": "a951-a772-7ce0-0b64"
                   }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Paragon of Battle",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "20cb-4eec-0844-8a97",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "253c-d694-4695-c89e",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "0cd5-b269-e3bc-028b",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "024e-bdb1-7982-25a0",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
+                  }
                 ]
               }
             ],
@@ -59581,6 +62821,35 @@
                     "name": "INV",
                     "$text": "5+",
                     "typeId": "a951-a772-7ce0-0b64"
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "comment": "Combat Veterans (+1, max 10)",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8cf8-9be5-91d6-c96d",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "f714-1726-37d3-44df",
+                        "type": "increment",
+                        "value": 1
+                      },
+                      {
+                        "field": "29c5-925d-5b1d-1e77",
+                        "type": "increment",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }

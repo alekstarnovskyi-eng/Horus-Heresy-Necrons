@@ -482,8 +482,55 @@ def model_profile(m, seed, name=None, stats=None, type_str=None):
     else:
         raise ValueError(k)
     vals = {kk: ("-" if v in ("–", None) else v) for kk, v in vals.items()}
-    return {"name": name, "id": hid("mp:" + seed + name), "hidden": False, "typeId": tid, "typeName": tname,
+    prof = {"name": name, "id": hid("mp:" + seed + name), "hidden": False, "typeId": tid, "typeName": tname,
             "characteristics": chars(tid, vals)}
+    if k == "inf":
+        groups = prime_stat_groups(vals, type_str)
+        if groups:
+            prof["modifierGroups"] = groups
+    return prof
+
+
+PARAGON_OF_BATTLE = "20cb-4eec-0844-8a97"
+COMBAT_VETERANS = "8cf8-9be5-91d6-c96d"
+MASTER_SERGEANT = "2c90-1d52-7075-59d3"
+
+
+def _num(v):
+    try:
+        return int(str(v).rstrip("*"))
+    except ValueError:
+        return None
+
+
+def prime_stat_groups(vals, type_str):
+    """Characteristic changes from Prime Advantages, the same way the other catalogues apply them."""
+    cid = PTYPES[PT_PROFILE]
+    base, subs = parse_type(type_str)
+
+    def in_unit(entry_id):
+        return [{"childId": entry_id, "field": "selections", "includeChildSelections": True, "scope": "unit",
+                 "shared": True, "type": "atLeast", "value": 1}]
+
+    def inc(stat, n=1):
+        return {"field": cid[stat], "type": "increment", "value": n}
+
+    groups = []
+    if "Command" in subs:
+        groups.append({"comment": "Paragon of Battle", "type": "and", "conditions": in_unit(PARAGON_OF_BATTLE),
+                       "modifiers": [inc("WS"), inc("BS"), inc("A")]})
+    if "Sergeant" in subs:
+        groups.append({"comment": "Master Sergeant", "type": "and", "conditions": in_unit(MASTER_SERGEANT),
+                       "modifiers": [inc("WS"), inc("A"), inc("LD"),
+                                     {"arg": "Sergeant", "field": cid["Type"], "type": "replace", "value": "Sergeant, Champion"}]})
+    vet = [inc(st) for st in ("LD", "CL", "WP", "IN") if (_num(vals.get(st)) or 99) < 10]
+    if vet:
+        groups.append({"comment": "Combat Veterans (+1, max 10)", "type": "and", "conditions": in_unit(COMBAT_VETERANS),
+                       "modifiers": vet})
+    if base in ("Infantry", "Cavalry"):
+        groups.append({"comment": "Engrammatic Soldiers", "type": "and",
+                       "conditions": in_unit(hid("prime:Engrammatic Soldiers")), "modifiers": [inc("CL", 2)]})
+    return groups
 
 
 def gear_items(m):
