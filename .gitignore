@@ -1,0 +1,35 @@
+# Ignore everything
+*
+
+# Dont' ignore tests
+!tests/*
+
+# Don't ignore .git* files
+!.gitignore
+!.gitattributes
+
+# Don't ignore catalogues and game system
+!*.cat
+!*.gst
+
+# Don't ignore docs
+!*.md
+
+!patch_orks_detachments.py
+
+# Don't ignore catalogue / game system JSON files
+!*.json
+
+# Don't ignore github files
+!/.github
+!/.github/**
+
+# Don't ignore .yml for CI build definitions
+!*.yml
+
+# Don't ignore data generators
+!tools/
+!tools/**
+
+# Python cache
+__pycache__/
