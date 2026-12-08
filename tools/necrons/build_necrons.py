@@ -879,6 +879,85 @@ UNIT_ENTRY_ID = {}
 ROOT_LINKS = []
 
 
+INTERCEPTOR_TRAIT = "eb97-548b-dc3a-38a7"  # Traits library
+
+
+def _unit_is(u, *names):
+    return u["name"] in names
+
+
+def sequela_rule_changes(u, info, useed):
+    """Show/hide rule links depending on the Aeonic Sequelae chosen for the army.
+    Returns new (hidden-by-default) links; existing links in `info` get 'hide' modifiers in place."""
+    traits = set(u["traits"]).union(*[set(m.get("traits", [])) for m in u["models"]])
+    vehicle = any(m["kind"] in ("veh", "knight") for m in u["models"])
+    flyer = any("Flyer" in m["type"] for m in u["models"])
+    command = u["role"] in ("High Command", "Command", "Warlord")
+    changes = []  # (sequela, "gain"/"lose", rule-or-trait name)
+
+    def vanguard_up(seq, new_val):
+        cur = next((r for r in u["rules"] if r.startswith("Vanguard (")), None)
+        if cur:
+            changes.append((seq, "lose", cur))
+        changes.append((seq, "gain", f"Vanguard ({new_val})"))
+
+    if vehicle or _unit_is(u, "Annihilation Barge"):
+        if not any(r.startswith("Vanguard (") for r in u["rules"]):
+            changes.append(("Awoken Vaults", "gain", "Vanguard (1)"))
+    if _unit_is(u, "Macrocyte Warriors", "Cryptothralls", "Hierotek Circle"):
+        changes.append(("Canoptek Forge", "gain", "Line (1)"))
+    if "Canoptek" in traits and not any(r.startswith("Ever-Living") for r in u["rules"]):
+        changes.append(("Canoptek Forge", "gain", "Ever-Living (6+)"))
+    if "Destroyer" in traits:
+        cur = next((r for r in u["rules"] if r.startswith("Vanguard (")), None)
+        if cur:
+            vanguard_up("Cult of Annihilation", int(re.search(r"\d+", cur).group()) + 1)
+    if flyer:
+        changes.append(("Forsaken Voidfarers", "gain-trait", "Interceptor"))
+    if _unit_is(u, "Necron Warriors"):
+        changes.append(("Horrors of Old", "lose", "Endless Legions"))
+    if command and "Hyperspace Hunter" not in traits:
+        changes.append(("Hypercrypt Legion", "gain-trait", "Hyperspace Hunter"))
+    if _unit_is(u, "Flayed Ones"):
+        changes.append(("Mark of the Flayer", "lose", "Heedless"))
+    if "Triarch" in traits and not any(r.startswith("Vanguard (") for r in u["rules"]):
+        changes.append(("Servants of the Ankh", "gain", "Vanguard (2)"))
+    if _unit_is(u, "Canoptek Spyders", "Canoptek Reanimators"):
+        changes += [("Slumbering Tombs", "lose", r) for r in u["rules"] if r.startswith("Support Unit")]
+        changes.append(("Slumbering Tombs", "gain", "Line (1)"))
+    if _unit_is(u, "Canoptek Scarabs"):
+        changes += [("Slumbering Tombs", "lose", "Expendable (3)"), ("Slumbering Tombs", "lose", "Heedless"),
+                    ("Slumbering Tombs", "gain", "Line (3)")]
+    if _unit_is(u, "Canoptek Wraiths", "Canoptek Tomb Sentinel", "Canoptek Tomb Stalker"):
+        vanguard_up("Slumbering Tombs", 2)
+    if _unit_is(u, "Necron Warriors", "Immortals"):
+        changes += [("Slumbering Tombs", "lose", "Line (1)"), ("Slumbering Tombs", "gain", "Support Unit (3)")]
+
+    new_links = []
+    by_name = {}
+    for lk in info:
+        by_name.setdefault(lk["name"], []).append(lk)
+    for seq, kind, name in changes:
+        cond = roster_has(SEQ_ID[seq])
+        if kind == "lose":
+            for lk in by_name.get(name, []):
+                lk.setdefault("modifiers", []).append({"comment": f"{seq}: loses {name}", "field": "hidden", "type": "set",
+                                                       "value": True, "conditions": [cond]})
+            continue
+        if kind == "gain":
+            lk = rule_link(name, useed + ":seq:" + seq)
+        elif name == "Interceptor":
+            lk = {"name": name, "id": hid("tl:" + useed + ":seq:" + seq + name), "hidden": False, "targetId": INTERCEPTOR_TRAIT, "type": "profile"}
+        else:
+            lk = trait_link(name, useed + ":seq:" + seq)
+        lk["id"] = hid("seqlink:" + useed + seq + name)
+        lk["hidden"] = True
+        lk.setdefault("modifiers", []).append({"comment": f"{seq}: gains {name}", "field": "hidden", "type": "set", "value": False,
+                                               "conditions": [cond]})
+        new_links.append(lk)
+    return new_links
+
+
 def build_unit(u):
     useed = "unit:" + u["name"]
     uid = hid(useed)
@@ -909,6 +988,7 @@ def build_unit(u):
                     "repeats": [{"childId": mid, "field": "selections", "includeChildSelections": False, "repeats": 1, "roundUp": False,
                                  "scope": "parent", "shared": True, "value": 1}]})
     info = [rule_link(r, useed) for r in u["rules"]] + [x for x in (trait_link(t, useed) for t in u["traits"]) if x]
+    info += sequela_rule_changes(u, info, useed)
     if info:
         entry["infoLinks"] = info
     if u["note"]:
@@ -1025,7 +1105,8 @@ catalogue = {
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "publications": [{"id": PUB_ID, "name": "Codex Xenologica – Necrons (HH3) v1.5", "shortName": "Xenologica Necrons"}],
     "categoryEntries": category_entries,
-    "catalogueLinks": [{"name": "Special Rules", "id": hid("catlink:sr"), "targetId": SPECIAL_RULES_LIB, "type": "catalogue", "importRootEntries": False}],
+    "catalogueLinks": [{"name": "Special Rules", "id": hid("catlink:sr"), "targetId": SPECIAL_RULES_LIB, "type": "catalogue", "importRootEntries": False},
+                       {"name": "Traits", "id": hid("catlink:traits"), "targetId": "df17-7a05-0826-6e22", "type": "catalogue", "importRootEntries": False}],
     "entryLinks": [lk for _, lk in ROOT_LINKS] + ROOT_EXTRA,
     "sharedSelectionEntries": SHARED_ENTRIES,
     "sharedSelectionEntryGroups": SHARED_GROUPS,

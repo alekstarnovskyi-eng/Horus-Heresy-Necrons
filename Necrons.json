@@ -5,9 +5,9 @@
     "authorName": "IvRom201 / generated from Codex Xenologica – Necrons v1.5",
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
-    "gameSystemRevision": 64,
+    "gameSystemRevision": 65,
     "library": false,
-    "revision": 8,
+    "revision": 9,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "publications": [
@@ -94,6 +94,13 @@
         "name": "Special Rules",
         "id": "6a23-9eb0-63b5-a72d",
         "targetId": "106b-693b-99f2-00c3",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "name": "Traits",
+        "id": "3a19-1b57-6531-1089",
+        "targetId": "df17-7a05-0826-6e22",
         "type": "catalogue",
         "importRootEntries": false
       }
@@ -17028,6 +17035,33 @@
             "hidden": false,
             "targetId": "cd0e-d3fb-3c14-e403",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "1f6a-5d45-c9b2-4ce8",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -18158,6 +18192,33 @@
             "hidden": false,
             "targetId": "cd0e-d3fb-3c14-e403",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "3ea2-a578-834f-f135",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -19211,6 +19272,33 @@
             "hidden": false,
             "targetId": "39d1-874b-e938-215d",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "360b-29ab-0add-b6ab",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -20396,6 +20484,33 @@
             "hidden": false,
             "targetId": "39d1-874b-e938-215d",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "fd66-2ffb-b6cd-f8c8",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -21291,6 +21406,33 @@
             "hidden": false,
             "targetId": "d51f-40ce-b46e-ab80",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "2adf-c9c6-d33e-6e18",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "comment": "Profile M is printed as 6 in the codex."
@@ -22636,6 +22778,33 @@
             "hidden": false,
             "targetId": "d51f-40ce-b46e-ab80",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "7e1f-bfae-71d1-9870",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "comment": "Wargear lists a Flensing Claw, options refer to a Photonic Assault Claw: the Flensing Claw is used as the default. The Pair of Hyperphase Threshers replaces both the Thresher and the claw."
@@ -24989,6 +25158,65 @@
             "hidden": false,
             "targetId": "39d1-874b-e938-215d",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "2db3-c7f0-9241-e5fc",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Vanguard (2)",
+            "id": "a719-0aab-1183-203b",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (2)"
+              },
+              {
+                "comment": "Servants of the Ankh: gains Vanguard (2)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "6475-41e3-3db3-1fd4",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -27886,6 +28114,33 @@
             "hidden": false,
             "targetId": "6406-1a0b-3078-bd09",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "95e5-9871-bb87-14bd",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -29725,6 +29980,70 @@
             "hidden": false,
             "targetId": "90e7-2a20-9e3a-8fc1",
             "type": "profile"
+          },
+          {
+            "name": "Line (1)",
+            "id": "7fc4-c126-7e3a-5fc5",
+            "hidden": true,
+            "targetId": "1b5d-ceec-802a-c611",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Line (1)"
+              },
+              {
+                "comment": "Canoptek Forge: gains Line (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "dd6c-9e45-eb19-b660",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ever-Living (6+)",
+            "id": "60bc-a749-1d1d-8484",
+            "hidden": true,
+            "targetId": "376c-2be0-b1a6-b203",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Ever-Living (6+)"
+              },
+              {
+                "comment": "Canoptek Forge: gains Ever-Living (6+)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "dd6c-9e45-eb19-b660",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -31789,6 +32108,38 @@
             "hidden": false,
             "targetId": "39d1-874b-e938-215d",
             "type": "profile"
+          },
+          {
+            "name": "Line (1)",
+            "id": "ce86-1a10-152e-15fd",
+            "hidden": true,
+            "targetId": "1b5d-ceec-802a-c611",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Line (1)"
+              },
+              {
+                "comment": "Canoptek Forge: gains Line (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "dd6c-9e45-eb19-b660",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "comment": "Option text says 'Synaptic Disruptor' (read as Synaptic Disintegrator) and 'Immortal Guardian' (read as Hierotek Guardian)."
@@ -32511,6 +32862,38 @@
             "hidden": false,
             "targetId": "39d1-874b-e938-215d",
             "type": "profile"
+          },
+          {
+            "name": "Line (1)",
+            "id": "87c8-6397-ae2a-1422",
+            "hidden": true,
+            "targetId": "1b5d-ceec-802a-c611",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Line (1)"
+              },
+              {
+                "comment": "Canoptek Forge: gains Line (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "dd6c-9e45-eb19-b660",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -34966,6 +35349,38 @@
             "hidden": false,
             "targetId": "e6d8-c17e-7902-6f6e",
             "type": "profile"
+          },
+          {
+            "name": "Vanguard (2)",
+            "id": "6e34-355b-a44f-01b7",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (2)"
+              },
+              {
+                "comment": "Servants of the Ankh: gains Vanguard (2)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "6475-41e3-3db3-1fd4",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "comment": "Rods of Covenant replace both the Voidblade and the Particle Caster."
@@ -36234,7 +36649,27 @@
             "id": "3f74-186a-5196-a6bb",
             "hidden": false,
             "targetId": "a3f3-72c6-7e01-6cab",
-            "type": "rule"
+            "type": "rule",
+            "modifiers": [
+              {
+                "comment": "Mark of the Flayer: loses Heedless",
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "ee0f-3a5f-f017-4660",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Infiltrate (9)",
@@ -37116,6 +37551,24 @@
                 "field": "name",
                 "type": "set",
                 "value": "Vanguard (1)"
+              },
+              {
+                "comment": "Cult of Annihilation: loses Vanguard (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "27b8-e5ab-c655-3585",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
               }
             ]
           },
@@ -37146,6 +37599,38 @@
             "hidden": false,
             "targetId": "d51f-40ce-b46e-ab80",
             "type": "profile"
+          },
+          {
+            "name": "Vanguard (2)",
+            "id": "7b04-c567-9060-2e8f",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (2)"
+              },
+              {
+                "comment": "Cult of Annihilation: gains Vanguard (2)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "27b8-e5ab-c655-3585",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -37978,6 +38463,24 @@
                 "field": "name",
                 "type": "set",
                 "value": "Vanguard (1)"
+              },
+              {
+                "comment": "Slumbering Tombs: loses Vanguard (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "862a-d3c0-022e-e634",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
               }
             ]
           },
@@ -38001,6 +38504,70 @@
             "hidden": false,
             "targetId": "90e7-2a20-9e3a-8fc1",
             "type": "profile"
+          },
+          {
+            "name": "Ever-Living (6+)",
+            "id": "4ef6-5d8d-400c-8db4",
+            "hidden": true,
+            "targetId": "376c-2be0-b1a6-b203",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Ever-Living (6+)"
+              },
+              {
+                "comment": "Canoptek Forge: gains Ever-Living (6+)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "dd6c-9e45-eb19-b660",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Vanguard (2)",
+            "id": "5153-6dec-aa6d-55e4",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (2)"
+              },
+              {
+                "comment": "Slumbering Tombs: gains Vanguard (2)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "862a-d3c0-022e-e634",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -38939,7 +39506,27 @@
             "id": "c6c3-905d-b934-a4cb",
             "hidden": false,
             "targetId": "b9d5-3af1-277b-37a6",
-            "type": "rule"
+            "type": "rule",
+            "modifiers": [
+              {
+                "comment": "Horrors of Old: loses Endless Legions",
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "4ed1-4b72-0f0f-677d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Line (1)",
@@ -38952,6 +39539,24 @@
                 "field": "name",
                 "type": "set",
                 "value": "Line (1)"
+              },
+              {
+                "comment": "Slumbering Tombs: loses Line (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "862a-d3c0-022e-e634",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
               }
             ]
           },
@@ -38975,6 +39580,38 @@
             "hidden": false,
             "targetId": "39d1-874b-e938-215d",
             "type": "profile"
+          },
+          {
+            "name": "Support Unit (3)",
+            "id": "87c2-9f55-560e-b686",
+            "hidden": true,
+            "targetId": "313f-7ed6-3833-e97c",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Support Unit (3)"
+              },
+              {
+                "comment": "Slumbering Tombs: gains Support Unit (3)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "862a-d3c0-022e-e634",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -39746,6 +40383,24 @@
                 "field": "name",
                 "type": "set",
                 "value": "Line (1)"
+              },
+              {
+                "comment": "Slumbering Tombs: loses Line (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "862a-d3c0-022e-e634",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
               }
             ]
           },
@@ -39769,6 +40424,38 @@
             "hidden": false,
             "targetId": "39d1-874b-e938-215d",
             "type": "profile"
+          },
+          {
+            "name": "Support Unit (3)",
+            "id": "bbc1-6918-d2f7-3b33",
+            "hidden": true,
+            "targetId": "313f-7ed6-3833-e97c",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Support Unit (3)"
+              },
+              {
+                "comment": "Slumbering Tombs: gains Support Unit (3)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "862a-d3c0-022e-e634",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "comment": "Option text says the unit's 'Gauss Flayers' – Immortals carry Gauss Blasters."
@@ -40377,6 +41064,70 @@
             "hidden": false,
             "targetId": "90e7-2a20-9e3a-8fc1",
             "type": "profile"
+          },
+          {
+            "name": "Ever-Living (6+)",
+            "id": "b94b-a7c6-0de9-0151",
+            "hidden": true,
+            "targetId": "376c-2be0-b1a6-b203",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Ever-Living (6+)"
+              },
+              {
+                "comment": "Canoptek Forge: gains Ever-Living (6+)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "dd6c-9e45-eb19-b660",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Line (1)",
+            "id": "b756-fa36-d1d1-414c",
+            "hidden": true,
+            "targetId": "1b5d-ceec-802a-c611",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Line (1)"
+              },
+              {
+                "comment": "Slumbering Tombs: gains Line (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "862a-d3c0-022e-e634",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -41404,6 +42155,70 @@
             "hidden": false,
             "targetId": "90e7-2a20-9e3a-8fc1",
             "type": "profile"
+          },
+          {
+            "name": "Ever-Living (6+)",
+            "id": "5480-c9a5-d48f-dd5c",
+            "hidden": true,
+            "targetId": "376c-2be0-b1a6-b203",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Ever-Living (6+)"
+              },
+              {
+                "comment": "Canoptek Forge: gains Ever-Living (6+)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "dd6c-9e45-eb19-b660",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Line (1)",
+            "id": "b7f1-fceb-8b8f-2a7e",
+            "hidden": true,
+            "targetId": "1b5d-ceec-802a-c611",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Line (1)"
+              },
+              {
+                "comment": "Slumbering Tombs: gains Line (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "862a-d3c0-022e-e634",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -42084,6 +42899,38 @@
             "hidden": false,
             "targetId": "90e7-2a20-9e3a-8fc1",
             "type": "profile"
+          },
+          {
+            "name": "Ever-Living (6+)",
+            "id": "ffeb-ffb9-6c30-a749",
+            "hidden": true,
+            "targetId": "376c-2be0-b1a6-b203",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Ever-Living (6+)"
+              },
+              {
+                "comment": "Canoptek Forge: gains Ever-Living (6+)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "dd6c-9e45-eb19-b660",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "comment": "The Transdimensional Beamer has no profile in the codex."
@@ -43032,6 +43879,24 @@
                 "field": "name",
                 "type": "set",
                 "value": "Vanguard (1)"
+              },
+              {
+                "comment": "Cult of Annihilation: loses Vanguard (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "27b8-e5ab-c655-3585",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
               }
             ]
           },
@@ -43062,6 +43927,38 @@
             "hidden": false,
             "targetId": "d51f-40ce-b46e-ab80",
             "type": "profile"
+          },
+          {
+            "name": "Vanguard (2)",
+            "id": "ceec-a663-7371-3ef0",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (2)"
+              },
+              {
+                "comment": "Cult of Annihilation: gains Vanguard (2)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "27b8-e5ab-c655-3585",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -44192,6 +45089,24 @@
                 "field": "name",
                 "type": "set",
                 "value": "Vanguard (1)"
+              },
+              {
+                "comment": "Cult of Annihilation: loses Vanguard (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "27b8-e5ab-c655-3585",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
               }
             ]
           },
@@ -44222,6 +45137,38 @@
             "hidden": false,
             "targetId": "d51f-40ce-b46e-ab80",
             "type": "profile"
+          },
+          {
+            "name": "Vanguard (2)",
+            "id": "a1b5-3a68-6e3d-12a7",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (2)"
+              },
+              {
+                "comment": "Cult of Annihilation: gains Vanguard (2)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "27b8-e5ab-c655-3585",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -45447,6 +46394,38 @@
             "hidden": false,
             "targetId": "39d1-874b-e938-215d",
             "type": "profile"
+          },
+          {
+            "name": "Vanguard (1)",
+            "id": "4f70-789e-daac-a976",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (1)"
+              },
+              {
+                "comment": "Awoken Vaults: gains Vanguard (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "bc24-05c8-e783-2274",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "comment": "The wargear box lists a Tesla Destructor while the options exchange a Twin Tesla Destructor; the Twin version is used. Twin Enmitic Exterminator has no profile in the codex."
@@ -46679,6 +47658,38 @@
             "hidden": false,
             "targetId": "e6d8-c17e-7902-6f6e",
             "type": "profile"
+          },
+          {
+            "name": "Vanguard (2)",
+            "id": "314a-9aac-0c37-943f",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (2)"
+              },
+              {
+                "comment": "Servants of the Ankh: gains Vanguard (2)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "6475-41e3-3db3-1fd4",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -47641,6 +48652,38 @@
             "hidden": false,
             "targetId": "90e7-2a20-9e3a-8fc1",
             "type": "profile"
+          },
+          {
+            "name": "Ever-Living (6+)",
+            "id": "0305-3854-e42e-ee56",
+            "hidden": true,
+            "targetId": "376c-2be0-b1a6-b203",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Ever-Living (6+)"
+              },
+              {
+                "comment": "Canoptek Forge: gains Ever-Living (6+)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "dd6c-9e45-eb19-b660",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -48217,6 +49260,38 @@
             "hidden": false,
             "targetId": "e6fe-8cbd-c47f-cc39",
             "type": "profile"
+          },
+          {
+            "name": "Vanguard (1)",
+            "id": "630a-d5b1-7a20-c3e5",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (1)"
+              },
+              {
+                "comment": "Awoken Vaults: gains Vanguard (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "bc24-05c8-e783-2274",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -48705,6 +49780,38 @@
             "hidden": false,
             "targetId": "e6fe-8cbd-c47f-cc39",
             "type": "profile"
+          },
+          {
+            "name": "Vanguard (1)",
+            "id": "17f2-eac5-d76e-84bb",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (1)"
+              },
+              {
+                "comment": "Awoken Vaults: gains Vanguard (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "bc24-05c8-e783-2274",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "comment": "Access Points: the entire Left and Right Side Arcs of the Ghost Ark are counted as an Access Point."
@@ -49134,6 +50241,65 @@
             "hidden": false,
             "targetId": "e6fe-8cbd-c47f-cc39",
             "type": "profile"
+          },
+          {
+            "name": "Vanguard (1)",
+            "id": "25cb-e31c-3bec-b6f2",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (1)"
+              },
+              {
+                "comment": "Awoken Vaults: gains Vanguard (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "bc24-05c8-e783-2274",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Interceptor",
+            "id": "f1e2-9a4f-ba6c-af90",
+            "hidden": true,
+            "targetId": "eb97-548b-dc3a-38a7",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Forsaken Voidfarers: gains Interceptor",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "53fe-e366-494b-22bd",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -51265,6 +52431,24 @@
                 "field": "name",
                 "type": "set",
                 "value": "Expendable (3)"
+              },
+              {
+                "comment": "Slumbering Tombs: loses Expendable (3)",
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "862a-d3c0-022e-e634",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
               }
             ]
           },
@@ -51273,7 +52457,27 @@
             "id": "f13b-8f66-d69c-b16a",
             "hidden": false,
             "targetId": "a3f3-72c6-7e01-6cab",
-            "type": "rule"
+            "type": "rule",
+            "modifiers": [
+              {
+                "comment": "Slumbering Tombs: loses Heedless",
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "862a-d3c0-022e-e634",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Move Through Cover",
@@ -51302,6 +52506,70 @@
             "hidden": false,
             "targetId": "90e7-2a20-9e3a-8fc1",
             "type": "profile"
+          },
+          {
+            "name": "Ever-Living (6+)",
+            "id": "ea33-b9ff-8f15-0378",
+            "hidden": true,
+            "targetId": "376c-2be0-b1a6-b203",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Ever-Living (6+)"
+              },
+              {
+                "comment": "Canoptek Forge: gains Ever-Living (6+)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "dd6c-9e45-eb19-b660",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Line (3)",
+            "id": "a1ec-98f9-b0e4-64cc",
+            "hidden": true,
+            "targetId": "1b5d-ceec-802a-c611",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Line (3)"
+              },
+              {
+                "comment": "Slumbering Tombs: gains Line (3)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "862a-d3c0-022e-e634",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -52111,6 +53379,24 @@
                 "field": "name",
                 "type": "set",
                 "value": "Vanguard (1)"
+              },
+              {
+                "comment": "Slumbering Tombs: loses Vanguard (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "862a-d3c0-022e-e634",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
               }
             ]
           },
@@ -52141,6 +53427,70 @@
             "hidden": false,
             "targetId": "7b46-daf7-92ad-8b4f",
             "type": "profile"
+          },
+          {
+            "name": "Ever-Living (6+)",
+            "id": "0399-45d3-aad2-6dbc",
+            "hidden": true,
+            "targetId": "376c-2be0-b1a6-b203",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Ever-Living (6+)"
+              },
+              {
+                "comment": "Canoptek Forge: gains Ever-Living (6+)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "dd6c-9e45-eb19-b660",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Vanguard (2)",
+            "id": "ce9f-6247-01fd-8c02",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (2)"
+              },
+              {
+                "comment": "Slumbering Tombs: gains Vanguard (2)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "862a-d3c0-022e-e634",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -52866,6 +54216,24 @@
                 "field": "name",
                 "type": "set",
                 "value": "Vanguard (1)"
+              },
+              {
+                "comment": "Slumbering Tombs: loses Vanguard (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "862a-d3c0-022e-e634",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
               }
             ]
           },
@@ -52889,6 +54257,70 @@
             "hidden": false,
             "targetId": "90e7-2a20-9e3a-8fc1",
             "type": "profile"
+          },
+          {
+            "name": "Ever-Living (6+)",
+            "id": "f18a-3c8b-a36c-94a1",
+            "hidden": true,
+            "targetId": "376c-2be0-b1a6-b203",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Ever-Living (6+)"
+              },
+              {
+                "comment": "Canoptek Forge: gains Ever-Living (6+)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "dd6c-9e45-eb19-b660",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Vanguard (2)",
+            "id": "7c0a-af34-90d4-83d3",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (2)"
+              },
+              {
+                "comment": "Slumbering Tombs: gains Vanguard (2)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "862a-d3c0-022e-e634",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -54892,6 +56324,24 @@
                 "field": "name",
                 "type": "set",
                 "value": "Vanguard (1)"
+              },
+              {
+                "comment": "Cult of Annihilation: loses Vanguard (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "27b8-e5ab-c655-3585",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
               }
             ]
           },
@@ -54929,6 +56379,38 @@
             "hidden": false,
             "targetId": "7b46-daf7-92ad-8b4f",
             "type": "profile"
+          },
+          {
+            "name": "Vanguard (2)",
+            "id": "5871-8da7-8265-5b89",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (2)"
+              },
+              {
+                "comment": "Cult of Annihilation: gains Vanguard (2)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "27b8-e5ab-c655-3585",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -55614,6 +57096,38 @@
             "hidden": false,
             "targetId": "90e7-2a20-9e3a-8fc1",
             "type": "profile"
+          },
+          {
+            "name": "Ever-Living (6+)",
+            "id": "daf2-90f4-197e-a9ac",
+            "hidden": true,
+            "targetId": "376c-2be0-b1a6-b203",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Ever-Living (6+)"
+              },
+              {
+                "comment": "Canoptek Forge: gains Ever-Living (6+)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "dd6c-9e45-eb19-b660",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -55991,6 +57505,65 @@
             "hidden": false,
             "targetId": "e6fe-8cbd-c47f-cc39",
             "type": "profile"
+          },
+          {
+            "name": "Vanguard (1)",
+            "id": "ec0c-8f80-b591-b41d",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (1)"
+              },
+              {
+                "comment": "Awoken Vaults: gains Vanguard (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "bc24-05c8-e783-2274",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Interceptor",
+            "id": "4874-e316-b3c7-6d02",
+            "hidden": true,
+            "targetId": "eb97-548b-dc3a-38a7",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Forsaken Voidfarers: gains Interceptor",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "53fe-e366-494b-22bd",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -56489,6 +58062,65 @@
             "hidden": false,
             "targetId": "e6fe-8cbd-c47f-cc39",
             "type": "profile"
+          },
+          {
+            "name": "Vanguard (1)",
+            "id": "d207-883f-bece-6f97",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (1)"
+              },
+              {
+                "comment": "Awoken Vaults: gains Vanguard (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "bc24-05c8-e783-2274",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Interceptor",
+            "id": "7af6-33b1-8044-4f53",
+            "hidden": true,
+            "targetId": "eb97-548b-dc3a-38a7",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Forsaken Voidfarers: gains Interceptor",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "53fe-e366-494b-22bd",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -57055,6 +58687,38 @@
             "hidden": false,
             "targetId": "e6fe-8cbd-c47f-cc39",
             "type": "profile"
+          },
+          {
+            "name": "Vanguard (1)",
+            "id": "5f3f-e6cd-eef4-e351",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (1)"
+              },
+              {
+                "comment": "Awoken Vaults: gains Vanguard (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "bc24-05c8-e783-2274",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -57781,6 +59445,38 @@
             "hidden": false,
             "targetId": "e6fe-8cbd-c47f-cc39",
             "type": "profile"
+          },
+          {
+            "name": "Vanguard (1)",
+            "id": "231c-475c-8c9f-f472",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (1)"
+              },
+              {
+                "comment": "Awoken Vaults: gains Vanguard (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "bc24-05c8-e783-2274",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -58445,6 +60141,38 @@
             "hidden": false,
             "targetId": "8372-79d5-fb16-39e5",
             "type": "profile"
+          },
+          {
+            "name": "Vanguard (1)",
+            "id": "3903-2a91-5343-67aa",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (1)"
+              },
+              {
+                "comment": "Awoken Vaults: gains Vanguard (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "bc24-05c8-e783-2274",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -58988,6 +60716,38 @@
             "hidden": false,
             "targetId": "8372-79d5-fb16-39e5",
             "type": "profile"
+          },
+          {
+            "name": "Vanguard (1)",
+            "id": "8bd2-45c5-bf94-0119",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (1)"
+              },
+              {
+                "comment": "Awoken Vaults: gains Vanguard (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "bc24-05c8-e783-2274",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -59293,6 +61053,38 @@
             "hidden": false,
             "targetId": "8372-79d5-fb16-39e5",
             "type": "profile"
+          },
+          {
+            "name": "Vanguard (1)",
+            "id": "1779-1ff3-32d3-19da",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (1)"
+              },
+              {
+                "comment": "Awoken Vaults: gains Vanguard (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "bc24-05c8-e783-2274",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -60119,6 +61911,38 @@
             "hidden": false,
             "targetId": "90e7-2a20-9e3a-8fc1",
             "type": "profile"
+          },
+          {
+            "name": "Ever-Living (6+)",
+            "id": "ba3d-6269-c3a9-e33e",
+            "hidden": true,
+            "targetId": "376c-2be0-b1a6-b203",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Ever-Living (6+)"
+              },
+              {
+                "comment": "Canoptek Forge: gains Ever-Living (6+)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "dd6c-9e45-eb19-b660",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -60522,6 +62346,38 @@
             "hidden": false,
             "targetId": "7b46-daf7-92ad-8b4f",
             "type": "profile"
+          },
+          {
+            "name": "Vanguard (1)",
+            "id": "ab76-e03c-3109-278a",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (1)"
+              },
+              {
+                "comment": "Awoken Vaults: gains Vanguard (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "bc24-05c8-e783-2274",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -64695,6 +66551,38 @@
             "hidden": false,
             "targetId": "3713-01d1-7c0d-aa3a",
             "type": "profile"
+          },
+          {
+            "name": "Vanguard (1)",
+            "id": "b7b8-8737-2559-33ea",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (1)"
+              },
+              {
+                "comment": "Awoken Vaults: gains Vanguard (1)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "bc24-05c8-e783-2274",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -66314,6 +68202,33 @@
             "hidden": false,
             "targetId": "39d1-874b-e938-215d",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "a1d7-a67b-8102-1e65",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -67340,6 +69255,33 @@
             "hidden": false,
             "targetId": "4315-1fa5-4d5f-a9df",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "c666-1445-d8f6-affe",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -68061,6 +70003,33 @@
             "hidden": false,
             "targetId": "cd0e-d3fb-3c14-e403",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "3a87-7f00-66a6-59b8",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -68776,6 +70745,33 @@
             "hidden": false,
             "targetId": "cd0e-d3fb-3c14-e403",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "84d9-912c-7a2d-03a3",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "comment": "Eternal Warrior is printed without a value; (1) is used, as for the other Necron nobles.",
@@ -69558,6 +71554,33 @@
             "hidden": false,
             "targetId": "0743-82b6-a2b6-41b3",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "1cc2-3f15-533a-e015",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -70222,6 +72245,33 @@
             "hidden": false,
             "targetId": "7b46-daf7-92ad-8b4f",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "d90c-398e-3417-1697",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -70893,6 +72943,33 @@
             "hidden": false,
             "targetId": "39d1-874b-e938-215d",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "2a2f-c018-a5eb-08d5",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -71713,6 +73790,33 @@
             "hidden": false,
             "targetId": "cd0e-d3fb-3c14-e403",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "2f86-97d8-eb37-e85b",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -72361,6 +74465,33 @@
             "hidden": false,
             "targetId": "4315-1fa5-4d5f-a9df",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "e4dc-46f1-2559-31e3",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -73082,6 +75213,33 @@
             "hidden": false,
             "targetId": "d179-e7ff-2222-1b6b",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "22d3-1b52-419c-6d50",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -73939,6 +76097,33 @@
             "hidden": false,
             "targetId": "cb80-ead2-804e-7c3d",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "7441-0ba2-19aa-fa2e",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -74700,6 +76885,33 @@
             "hidden": false,
             "targetId": "cb80-ead2-804e-7c3d",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "ce3f-d715-2856-f707",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -76171,6 +78383,65 @@
             "hidden": false,
             "targetId": "8372-79d5-fb16-39e5",
             "type": "profile"
+          },
+          {
+            "name": "Hyperspace Hunter",
+            "id": "4cc4-563a-b5c2-1c09",
+            "hidden": true,
+            "targetId": "d79a-7a57-7d47-ceee",
+            "type": "profile",
+            "modifiers": [
+              {
+                "comment": "Hypercrypt Legion: gains Hyperspace Hunter",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "e09c-9635-fe78-214d",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Vanguard (2)",
+            "id": "0a02-22d9-341d-0bfd",
+            "hidden": true,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (2)"
+              },
+              {
+                "comment": "Servants of the Ankh: gains Vanguard (2)",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditions": [
+                  {
+                    "childId": "6475-41e3-3db3-1fd4",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
